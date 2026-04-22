@@ -1,0 +1,9 @@
+/home/cuttle/Desktop/Project/chapt8/plugins_practice/build/firstrobot_navigation2/CMakeFiles/uninstall.dir
+/home/cuttle/Desktop/Project/chapt8/plugins_practice/build/firstrobot_navigation2/CMakeFiles/firstrobot_navigation2_uninstall.dir
+/home/cuttle/Desktop/Project/chapt8/plugins_practice/build/firstrobot_navigation2/CMakeFiles/test.dir
+/home/cuttle/Desktop/Project/chapt8/plugins_practice/build/firstrobot_navigation2/CMakeFiles/edit_cache.dir
+/home/cuttle/Desktop/Project/chapt8/plugins_practice/build/firstrobot_navigation2/CMakeFiles/rebuild_cache.dir
+/home/cuttle/Desktop/Project/chapt8/plugins_practice/build/firstrobot_navigation2/CMakeFiles/list_install_components.dir
+/home/cuttle/Desktop/Project/chapt8/plugins_practice/build/firstrobot_navigation2/CMakeFiles/install.dir
+/home/cuttle/Desktop/Project/chapt8/plugins_practice/build/firstrobot_navigation2/CMakeFiles/install/local.dir
+/home/cuttle/Desktop/Project/chapt8/plugins_practice/build/firstrobot_navigation2/CMakeFiles/install/strip.dir

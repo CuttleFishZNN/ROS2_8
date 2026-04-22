@@ -1,0 +1,6 @@
+[console_scripts]
+get_robot_pose = firstrobot_application.get_robot_pose:main
+init_robot_pose = firstrobot_application.init_robot_pose:main
+nav_to_pose = firstrobot_application.nav_to_pose:main
+waypoint_follow = firstrobot_application.waypoint_follow:main
+

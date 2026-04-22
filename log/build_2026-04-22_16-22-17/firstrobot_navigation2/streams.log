@@ -1,0 +1,95 @@
+[0.066s] Invoking command in '/home/cuttle/Desktop/Project/chapt8/plugins_practice/build/firstrobot_navigation2': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/cuttle/Desktop/Project/chapt8/plugins_practice/src/firstrobot_navigation2 -DCMAKE_INSTALL_PREFIX=/home/cuttle/Desktop/Project/chapt8/plugins_practice/install/firstrobot_navigation2
+[0.596s] -- The C compiler identification is GNU 11.4.0
+[0.596s] -- The CXX compiler identification is GNU 11.4.0
+[0.597s] -- Detecting C compiler ABI info
+[0.597s] -- Detecting C compiler ABI info - done
+[0.597s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.597s] -- Detecting C compile features
+[0.597s] -- Detecting C compile features - done
+[0.597s] -- Detecting CXX compiler ABI info
+[0.627s] -- Detecting CXX compiler ABI info - done
+[0.642s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.642s] -- Detecting CXX compile features
+[0.643s] -- Detecting CXX compile features - done
+[0.649s] -- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.990s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[1.184s] -- Found ament_lint_auto: 0.12.15 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[1.368s] -- Added test 'flake8' to check Python code syntax and style conventions
+[1.368s] -- Added test 'lint_cmake' to check CMake code style
+[1.368s] -- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+[1.373s] -- Added test 'xmllint' to check XML markup files
+[1.378s] -- Configuring done
+[1.385s] -- Generating done
+[1.392s] -- Build files have been written to: /home/cuttle/Desktop/Project/chapt8/plugins_practice/build/firstrobot_navigation2
+[1.404s] Invoked command in '/home/cuttle/Desktop/Project/chapt8/plugins_practice/build/firstrobot_navigation2' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/cuttle/Desktop/Project/chapt8/plugins_practice/src/firstrobot_navigation2 -DCMAKE_INSTALL_PREFIX=/home/cuttle/Desktop/Project/chapt8/plugins_practice/install/firstrobot_navigation2
+[1.406s] Invoking command in '/home/cuttle/Desktop/Project/chapt8/plugins_practice/build/firstrobot_navigation2': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/cuttle/Desktop/Project/chapt8/plugins_practice/build/firstrobot_navigation2 -- -j8 -l8
+[1.491s] Invoked command in '/home/cuttle/Desktop/Project/chapt8/plugins_practice/build/firstrobot_navigation2' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/cuttle/Desktop/Project/chapt8/plugins_practice/build/firstrobot_navigation2 -- -j8 -l8
+[1.514s] Invoking command in '/home/cuttle/Desktop/Project/chapt8/plugins_practice/build/firstrobot_navigation2': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/cuttle/Desktop/Project/chapt8/plugins_practice/build/firstrobot_navigation2
+[1.525s] -- Install configuration: ""
+[1.526s] -- Installing: /home/cuttle/Desktop/Project/chapt8/plugins_practice/install/firstrobot_navigation2/share/firstrobot_navigation2/launch
+[1.528s] -- Installing: /home/cuttle/Desktop/Project/chapt8/plugins_practice/install/firstrobot_navigation2/share/firstrobot_navigation2/launch/navigation2.launch.py
+[1.528s] -- Installing: /home/cuttle/Desktop/Project/chapt8/plugins_practice/install/firstrobot_navigation2/share/firstrobot_navigation2/launch/slam.launch.py
+[1.528s] -- Installing: /home/cuttle/Desktop/Project/chapt8/plugins_practice/install/firstrobot_navigation2/share/firstrobot_navigation2/launch/__pycache__
+[1.528s] -- Installing: /home/cuttle/Desktop/Project/chapt8/plugins_practice/install/firstrobot_navigation2/share/firstrobot_navigation2/launch/__pycache__/navigation2.launch.cpython-310.pyc
+[1.529s] -- Installing: /home/cuttle/Desktop/Project/chapt8/plugins_practice/install/firstrobot_navigation2/share/firstrobot_navigation2/config
+[1.529s] -- Installing: /home/cuttle/Desktop/Project/chapt8/plugins_practice/install/firstrobot_navigation2/share/firstrobot_navigation2/config/nav2_params.yaml
+[1.529s] -- Installing: /home/cuttle/Desktop/Project/chapt8/plugins_practice/install/firstrobot_navigation2/share/firstrobot_navigation2/config/slam_params.yaml
+[1.529s] -- Installing: /home/cuttle/Desktop/Project/chapt8/plugins_practice/install/firstrobot_navigation2/share/firstrobot_navigation2/maps
+[1.531s] -- Installing: /home/cuttle/Desktop/Project/chapt8/plugins_practice/install/firstrobot_navigation2/share/firstrobot_navigation2/maps/room_before_slam.yaml
+[1.531s] -- Installing: /home/cuttle/Desktop/Project/chapt8/plugins_practice/install/firstrobot_navigation2/share/firstrobot_navigation2/maps/room_731x501_backup.pgm
+[1.532s] -- Installing: /home/cuttle/Desktop/Project/chapt8/plugins_practice/install/firstrobot_navigation2/share/firstrobot_navigation2/maps/room.yaml
+[1.532s] -- Installing: /home/cuttle/Desktop/Project/chapt8/plugins_practice/install/firstrobot_navigation2/share/firstrobot_navigation2/maps/room_large.yaml
+[1.532s] -- Installing: /home/cuttle/Desktop/Project/chapt8/plugins_practice/install/firstrobot_navigation2/share/firstrobot_navigation2/maps/room_effective_x20_from_current.yaml
+[1.532s] -- Installing: /home/cuttle/Desktop/Project/chapt8/plugins_practice/install/firstrobot_navigation2/share/firstrobot_navigation2/maps/room_slam_candidate.yaml
+[1.532s] -- Installing: /home/cuttle/Desktop/Project/chapt8/plugins_practice/install/firstrobot_navigation2/share/firstrobot_navigation2/maps/room_checked_preview.png
+[1.532s] -- Installing: /home/cuttle/Desktop/Project/chapt8/plugins_practice/install/firstrobot_navigation2/share/firstrobot_navigation2/maps/room_before_slam.pgm
+[1.533s] -- Installing: /home/cuttle/Desktop/Project/chapt8/plugins_practice/install/firstrobot_navigation2/share/firstrobot_navigation2/maps/room_previous_default.yaml
+[1.533s] -- Installing: /home/cuttle/Desktop/Project/chapt8/plugins_practice/install/firstrobot_navigation2/share/firstrobot_navigation2/maps/room_effective_x4_current.pgm
+[1.534s] -- Installing: /home/cuttle/Desktop/Project/chapt8/plugins_practice/install/firstrobot_navigation2/share/firstrobot_navigation2/maps/room_padding_large_2193x1503.yaml
+[1.534s] -- Installing: /home/cuttle/Desktop/Project/chapt8/plugins_practice/install/firstrobot_navigation2/share/firstrobot_navigation2/maps/room_effective_x4_preview.png
+[1.535s] -- Installing: /home/cuttle/Desktop/Project/chapt8/plugins_practice/install/firstrobot_navigation2/share/firstrobot_navigation2/maps/room_slam_candidate2.pgm
+[1.535s] -- Installing: /home/cuttle/Desktop/Project/chapt8/plugins_practice/install/firstrobot_navigation2/share/firstrobot_navigation2/maps/room_slam_candidate.pgm
+[1.535s] -- Installing: /home/cuttle/Desktop/Project/chapt8/plugins_practice/install/firstrobot_navigation2/share/firstrobot_navigation2/maps/room_effective_x20_from_current_preview.png
+[1.536s] -- Installing: /home/cuttle/Desktop/Project/chapt8/plugins_practice/install/firstrobot_navigation2/share/firstrobot_navigation2/maps/room_effective_x4.pgm
+[1.544s] -- Installing: /home/cuttle/Desktop/Project/chapt8/plugins_practice/install/firstrobot_navigation2/share/firstrobot_navigation2/maps/room_effective_x5_6.pgm
+[1.547s] -- Installing: /home/cuttle/Desktop/Project/chapt8/plugins_practice/install/firstrobot_navigation2/share/firstrobot_navigation2/maps/room_bad_artificial_x20.pgm
+[1.568s] -- Installing: /home/cuttle/Desktop/Project/chapt8/plugins_practice/install/firstrobot_navigation2/share/firstrobot_navigation2/maps/room_slam_big_candidate.yaml
+[1.568s] -- Installing: /home/cuttle/Desktop/Project/chapt8/plugins_practice/install/firstrobot_navigation2/share/firstrobot_navigation2/maps/room_effective_x10_from_current.pgm
+[1.578s] -- Installing: /home/cuttle/Desktop/Project/chapt8/plugins_practice/install/firstrobot_navigation2/share/firstrobot_navigation2/maps/room_original.yaml
+[1.581s] -- Installing: /home/cuttle/Desktop/Project/chapt8/plugins_practice/install/firstrobot_navigation2/share/firstrobot_navigation2/maps/room_padding_large_2193x1503.pgm
+[1.590s] -- Installing: /home/cuttle/Desktop/Project/chapt8/plugins_practice/install/firstrobot_navigation2/share/firstrobot_navigation2/maps/room_preview.png
+[1.597s] -- Installing: /home/cuttle/Desktop/Project/chapt8/plugins_practice/install/firstrobot_navigation2/share/firstrobot_navigation2/maps/room_large_preview.png
+[1.597s] -- Installing: /home/cuttle/Desktop/Project/chapt8/plugins_practice/install/firstrobot_navigation2/share/firstrobot_navigation2/maps/room_slam_big_candidate.pgm
+[1.598s] -- Installing: /home/cuttle/Desktop/Project/chapt8/plugins_practice/install/firstrobot_navigation2/share/firstrobot_navigation2/maps/room_slam_attempt.pgm
+[1.598s] -- Installing: /home/cuttle/Desktop/Project/chapt8/plugins_practice/install/firstrobot_navigation2/share/firstrobot_navigation2/maps/room_effective_x10_from_current.yaml
+[1.598s] -- Installing: /home/cuttle/Desktop/Project/chapt8/plugins_practice/install/firstrobot_navigation2/share/firstrobot_navigation2/maps/room_effective_x5_6_preview.png
+[1.598s] -- Installing: /home/cuttle/Desktop/Project/chapt8/plugins_practice/install/firstrobot_navigation2/share/firstrobot_navigation2/maps/room_previous_default.pgm
+[1.601s] -- Installing: /home/cuttle/Desktop/Project/chapt8/plugins_practice/install/firstrobot_navigation2/share/firstrobot_navigation2/maps/room_cleaned_preview.png
+[1.603s] -- Installing: /home/cuttle/Desktop/Project/chapt8/plugins_practice/install/firstrobot_navigation2/share/firstrobot_navigation2/maps/room_original.pgm
+[1.604s] -- Installing: /home/cuttle/Desktop/Project/chapt8/plugins_practice/install/firstrobot_navigation2/share/firstrobot_navigation2/maps/room_731x501_backup.yaml
+[1.605s] -- Installing: /home/cuttle/Desktop/Project/chapt8/plugins_practice/install/firstrobot_navigation2/share/firstrobot_navigation2/maps/room_slam_candidate2.yaml
+[1.606s] -- Installing: /home/cuttle/Desktop/Project/chapt8/plugins_practice/install/firstrobot_navigation2/share/firstrobot_navigation2/maps/room_slam_attempt.yaml
+[1.606s] -- Installing: /home/cuttle/Desktop/Project/chapt8/plugins_practice/install/firstrobot_navigation2/share/firstrobot_navigation2/maps/room_large.pgm
+[1.619s] -- Installing: /home/cuttle/Desktop/Project/chapt8/plugins_practice/install/firstrobot_navigation2/share/firstrobot_navigation2/maps/room_bad_artificial_x20.yaml
+[1.619s] -- Installing: /home/cuttle/Desktop/Project/chapt8/plugins_practice/install/firstrobot_navigation2/share/firstrobot_navigation2/maps/room_effective_x5_6_current.yaml
+[1.620s] -- Installing: /home/cuttle/Desktop/Project/chapt8/plugins_practice/install/firstrobot_navigation2/share/firstrobot_navigation2/maps/room.pgm
+[1.632s] -- Installing: /home/cuttle/Desktop/Project/chapt8/plugins_practice/install/firstrobot_navigation2/share/firstrobot_navigation2/maps/room_effective_x20_from_current.pgm
+[1.655s] -- Installing: /home/cuttle/Desktop/Project/chapt8/plugins_practice/install/firstrobot_navigation2/share/firstrobot_navigation2/maps/room_effective_x10_from_current_preview.png
+[1.658s] -- Installing: /home/cuttle/Desktop/Project/chapt8/plugins_practice/install/firstrobot_navigation2/share/firstrobot_navigation2/maps/room_effective_x5_6_current.pgm
+[1.658s] -- Installing: /home/cuttle/Desktop/Project/chapt8/plugins_practice/install/firstrobot_navigation2/share/firstrobot_navigation2/maps/room_effective_x4_current.yaml
+[1.660s] -- Installing: /home/cuttle/Desktop/Project/chapt8/plugins_practice/install/firstrobot_navigation2/share/ament_index/resource_index/package_run_dependencies/firstrobot_navigation2
+[1.661s] -- Installing: /home/cuttle/Desktop/Project/chapt8/plugins_practice/install/firstrobot_navigation2/share/ament_index/resource_index/parent_prefix_path/firstrobot_navigation2
+[1.662s] -- Installing: /home/cuttle/Desktop/Project/chapt8/plugins_practice/install/firstrobot_navigation2/share/firstrobot_navigation2/environment/ament_prefix_path.sh
+[1.663s] -- Installing: /home/cuttle/Desktop/Project/chapt8/plugins_practice/install/firstrobot_navigation2/share/firstrobot_navigation2/environment/ament_prefix_path.dsv
+[1.663s] -- Installing: /home/cuttle/Desktop/Project/chapt8/plugins_practice/install/firstrobot_navigation2/share/firstrobot_navigation2/environment/path.sh
+[1.664s] -- Installing: /home/cuttle/Desktop/Project/chapt8/plugins_practice/install/firstrobot_navigation2/share/firstrobot_navigation2/environment/path.dsv
+[1.664s] -- Installing: /home/cuttle/Desktop/Project/chapt8/plugins_practice/install/firstrobot_navigation2/share/firstrobot_navigation2/local_setup.bash
+[1.665s] -- Installing: /home/cuttle/Desktop/Project/chapt8/plugins_practice/install/firstrobot_navigation2/share/firstrobot_navigation2/local_setup.sh
+[1.665s] -- Installing: /home/cuttle/Desktop/Project/chapt8/plugins_practice/install/firstrobot_navigation2/share/firstrobot_navigation2/local_setup.zsh
+[1.666s] -- Installing: /home/cuttle/Desktop/Project/chapt8/plugins_practice/install/firstrobot_navigation2/share/firstrobot_navigation2/local_setup.dsv
+[1.667s] -- Installing: /home/cuttle/Desktop/Project/chapt8/plugins_practice/install/firstrobot_navigation2/share/firstrobot_navigation2/package.dsv
+[1.667s] -- Installing: /home/cuttle/Desktop/Project/chapt8/plugins_practice/install/firstrobot_navigation2/share/ament_index/resource_index/packages/firstrobot_navigation2
+[1.668s] -- Installing: /home/cuttle/Desktop/Project/chapt8/plugins_practice/install/firstrobot_navigation2/share/firstrobot_navigation2/cmake/firstrobot_navigation2Config.cmake
+[1.669s] -- Installing: /home/cuttle/Desktop/Project/chapt8/plugins_practice/install/firstrobot_navigation2/share/firstrobot_navigation2/cmake/firstrobot_navigation2Config-version.cmake
+[1.670s] -- Installing: /home/cuttle/Desktop/Project/chapt8/plugins_practice/install/firstrobot_navigation2/share/firstrobot_navigation2/package.xml
+[1.695s] Invoked command in '/home/cuttle/Desktop/Project/chapt8/plugins_practice/build/firstrobot_navigation2' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/cuttle/Desktop/Project/chapt8/plugins_practice/build/firstrobot_navigation2

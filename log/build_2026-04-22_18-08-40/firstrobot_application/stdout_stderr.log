@@ -1,0 +1,22 @@
+running egg_info
+writing ../../build/firstrobot_application/firstrobot_application.egg-info/PKG-INFO
+writing dependency_links to ../../build/firstrobot_application/firstrobot_application.egg-info/dependency_links.txt
+writing entry points to ../../build/firstrobot_application/firstrobot_application.egg-info/entry_points.txt
+writing requirements to ../../build/firstrobot_application/firstrobot_application.egg-info/requires.txt
+writing top-level names to ../../build/firstrobot_application/firstrobot_application.egg-info/top_level.txt
+reading manifest file '../../build/firstrobot_application/firstrobot_application.egg-info/SOURCES.txt'
+writing manifest file '../../build/firstrobot_application/firstrobot_application.egg-info/SOURCES.txt'
+running build
+running build_py
+running install
+running install_lib
+running install_data
+running install_egg_info
+removing '/home/cuttle/Desktop/Project/chapt8/plugins_practice/install/firstrobot_application/lib/python3.10/site-packages/firstrobot_application-0.0.0-py3.10.egg-info' (and everything under it)
+Copying ../../build/firstrobot_application/firstrobot_application.egg-info to /home/cuttle/Desktop/Project/chapt8/plugins_practice/install/firstrobot_application/lib/python3.10/site-packages/firstrobot_application-0.0.0-py3.10.egg-info
+running install_scripts
+Installing get_robot_pose script to /home/cuttle/Desktop/Project/chapt8/plugins_practice/install/firstrobot_application/lib/firstrobot_application
+Installing init_robot_pose script to /home/cuttle/Desktop/Project/chapt8/plugins_practice/install/firstrobot_application/lib/firstrobot_application
+Installing nav_to_pose script to /home/cuttle/Desktop/Project/chapt8/plugins_practice/install/firstrobot_application/lib/firstrobot_application
+Installing waypoint_follow script to /home/cuttle/Desktop/Project/chapt8/plugins_practice/install/firstrobot_application/lib/firstrobot_application
+writing list of installed files to '/home/cuttle/Desktop/Project/chapt8/plugins_practice/build/firstrobot_application/install.log'

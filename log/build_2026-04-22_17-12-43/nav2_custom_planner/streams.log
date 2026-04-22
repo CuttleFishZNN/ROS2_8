@@ -1,0 +1,28 @@
+[0.449s] Invoking command in '/home/cuttle/Desktop/Project/chapt8/plugins_practice/build/nav2_custom_planner': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/cuttle/Desktop/Project/chapt8/plugins_practice/build/nav2_custom_planner -- -j8 -l8
+[0.577s] [35m[1mConsolidate compiler generated dependencies of target nav2_custom_planner_plugin[0m
+[0.626s] [100%] Built target nav2_custom_planner_plugin
+[1.019s] Invoked command in '/home/cuttle/Desktop/Project/chapt8/plugins_practice/build/nav2_custom_planner' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/cuttle/Desktop/Project/chapt8/plugins_practice/build/nav2_custom_planner -- -j8 -l8
+[1.023s] Invoking command in '/home/cuttle/Desktop/Project/chapt8/plugins_practice/build/nav2_custom_planner': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/cuttle/Desktop/Project/chapt8/plugins_practice/build/nav2_custom_planner
+[1.049s] -- Install configuration: ""
+[1.050s] -- Up-to-date: /home/cuttle/Desktop/Project/chapt8/plugins_practice/install/nav2_custom_planner/lib/libnav2_custom_planner_plugin.so
+[1.050s] -- Up-to-date: /home/cuttle/Desktop/Project/chapt8/plugins_practice/install/nav2_custom_planner/include/
+[1.050s] -- Up-to-date: /home/cuttle/Desktop/Project/chapt8/plugins_practice/install/nav2_custom_planner/include//nav2_custom_planner
+[1.050s] -- Up-to-date: /home/cuttle/Desktop/Project/chapt8/plugins_practice/install/nav2_custom_planner/include//nav2_custom_planner/nav2_custom_planner.hpp
+[1.050s] -- Up-to-date: /home/cuttle/Desktop/Project/chapt8/plugins_practice/install/nav2_custom_planner/share/nav2_custom_planner/custom_planner_plugin.xml
+[1.050s] -- Up-to-date: /home/cuttle/Desktop/Project/chapt8/plugins_practice/install/nav2_custom_planner/share/ament_index/resource_index/package_run_dependencies/nav2_custom_planner
+[1.051s] -- Up-to-date: /home/cuttle/Desktop/Project/chapt8/plugins_practice/install/nav2_custom_planner/share/ament_index/resource_index/parent_prefix_path/nav2_custom_planner
+[1.051s] -- Up-to-date: /home/cuttle/Desktop/Project/chapt8/plugins_practice/install/nav2_custom_planner/share/nav2_custom_planner/environment/ament_prefix_path.sh
+[1.051s] -- Up-to-date: /home/cuttle/Desktop/Project/chapt8/plugins_practice/install/nav2_custom_planner/share/nav2_custom_planner/environment/ament_prefix_path.dsv
+[1.051s] -- Up-to-date: /home/cuttle/Desktop/Project/chapt8/plugins_practice/install/nav2_custom_planner/share/nav2_custom_planner/environment/path.sh
+[1.051s] -- Up-to-date: /home/cuttle/Desktop/Project/chapt8/plugins_practice/install/nav2_custom_planner/share/nav2_custom_planner/environment/path.dsv
+[1.051s] -- Up-to-date: /home/cuttle/Desktop/Project/chapt8/plugins_practice/install/nav2_custom_planner/share/nav2_custom_planner/local_setup.bash
+[1.051s] -- Up-to-date: /home/cuttle/Desktop/Project/chapt8/plugins_practice/install/nav2_custom_planner/share/nav2_custom_planner/local_setup.sh
+[1.051s] -- Up-to-date: /home/cuttle/Desktop/Project/chapt8/plugins_practice/install/nav2_custom_planner/share/nav2_custom_planner/local_setup.zsh
+[1.051s] -- Up-to-date: /home/cuttle/Desktop/Project/chapt8/plugins_practice/install/nav2_custom_planner/share/nav2_custom_planner/local_setup.dsv
+[1.051s] -- Installing: /home/cuttle/Desktop/Project/chapt8/plugins_practice/install/nav2_custom_planner/share/nav2_custom_planner/package.dsv
+[1.051s] -- Up-to-date: /home/cuttle/Desktop/Project/chapt8/plugins_practice/install/nav2_custom_planner/share/ament_index/resource_index/packages/nav2_custom_planner
+[1.052s] -- Up-to-date: /home/cuttle/Desktop/Project/chapt8/plugins_practice/install/nav2_custom_planner/share/ament_index/resource_index/nav2_core__pluginlib__plugin/nav2_custom_planner
+[1.052s] -- Up-to-date: /home/cuttle/Desktop/Project/chapt8/plugins_practice/install/nav2_custom_planner/share/nav2_custom_planner/cmake/nav2_custom_plannerConfig.cmake
+[1.052s] -- Up-to-date: /home/cuttle/Desktop/Project/chapt8/plugins_practice/install/nav2_custom_planner/share/nav2_custom_planner/cmake/nav2_custom_plannerConfig-version.cmake
+[1.052s] -- Up-to-date: /home/cuttle/Desktop/Project/chapt8/plugins_practice/install/nav2_custom_planner/share/nav2_custom_planner/package.xml
+[1.058s] Invoked command in '/home/cuttle/Desktop/Project/chapt8/plugins_practice/build/nav2_custom_planner' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/cuttle/Desktop/Project/chapt8/plugins_practice/build/nav2_custom_planner

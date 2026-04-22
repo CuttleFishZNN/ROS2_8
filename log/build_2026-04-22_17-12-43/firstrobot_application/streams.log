@@ -1,0 +1,24 @@
+[1.101s] Invoking command in '/home/cuttle/Desktop/Project/chapt8/plugins_practice/src/firstrobot_application': PYTHONPATH=/home/cuttle/Desktop/Project/chapt8/plugins_practice/build/firstrobot_application/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/cuttle/Desktop/Project/chapt8/plugins_practice/install/firstrobot_application/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/firstrobot_application build --build-base /home/cuttle/Desktop/Project/chapt8/plugins_practice/build/firstrobot_application/build install --record /home/cuttle/Desktop/Project/chapt8/plugins_practice/build/firstrobot_application/install.log --single-version-externally-managed install_data
+[1.449s] running egg_info
+[1.450s] writing ../../build/firstrobot_application/firstrobot_application.egg-info/PKG-INFO
+[1.450s] writing dependency_links to ../../build/firstrobot_application/firstrobot_application.egg-info/dependency_links.txt
+[1.451s] writing entry points to ../../build/firstrobot_application/firstrobot_application.egg-info/entry_points.txt
+[1.451s] writing requirements to ../../build/firstrobot_application/firstrobot_application.egg-info/requires.txt
+[1.451s] writing top-level names to ../../build/firstrobot_application/firstrobot_application.egg-info/top_level.txt
+[1.456s] reading manifest file '../../build/firstrobot_application/firstrobot_application.egg-info/SOURCES.txt'
+[1.459s] writing manifest file '../../build/firstrobot_application/firstrobot_application.egg-info/SOURCES.txt'
+[1.459s] running build
+[1.459s] running build_py
+[1.459s] running install
+[1.460s] running install_lib
+[1.462s] running install_data
+[1.462s] running install_egg_info
+[1.465s] removing '/home/cuttle/Desktop/Project/chapt8/plugins_practice/install/firstrobot_application/lib/python3.10/site-packages/firstrobot_application-0.0.0-py3.10.egg-info' (and everything under it)
+[1.465s] Copying ../../build/firstrobot_application/firstrobot_application.egg-info to /home/cuttle/Desktop/Project/chapt8/plugins_practice/install/firstrobot_application/lib/python3.10/site-packages/firstrobot_application-0.0.0-py3.10.egg-info
+[1.466s] running install_scripts
+[1.499s] Installing get_robot_pose script to /home/cuttle/Desktop/Project/chapt8/plugins_practice/install/firstrobot_application/lib/firstrobot_application
+[1.499s] Installing init_robot_pose script to /home/cuttle/Desktop/Project/chapt8/plugins_practice/install/firstrobot_application/lib/firstrobot_application
+[1.499s] Installing nav_to_pose script to /home/cuttle/Desktop/Project/chapt8/plugins_practice/install/firstrobot_application/lib/firstrobot_application
+[1.499s] Installing waypoint_follow script to /home/cuttle/Desktop/Project/chapt8/plugins_practice/install/firstrobot_application/lib/firstrobot_application
+[1.499s] writing list of installed files to '/home/cuttle/Desktop/Project/chapt8/plugins_practice/build/firstrobot_application/install.log'
+[1.532s] Invoked command in '/home/cuttle/Desktop/Project/chapt8/plugins_practice/src/firstrobot_application' returned '0': PYTHONPATH=/home/cuttle/Desktop/Project/chapt8/plugins_practice/build/firstrobot_application/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/cuttle/Desktop/Project/chapt8/plugins_practice/install/firstrobot_application/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/firstrobot_application build --build-base /home/cuttle/Desktop/Project/chapt8/plugins_practice/build/firstrobot_application/build install --record /home/cuttle/Desktop/Project/chapt8/plugins_practice/build/firstrobot_application/install.log --single-version-externally-managed install_data

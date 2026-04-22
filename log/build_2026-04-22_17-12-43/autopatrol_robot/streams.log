@@ -1,0 +1,22 @@
+[0.971s] Invoking command in '/home/cuttle/Desktop/Project/chapt8/plugins_practice/src/autopatrol_robot': AMENT_PREFIX_PATH=/home/cuttle/Desktop/Project/chapt8/plugins_practice/install/firstrobot_navigation2:/home/cuttle/Desktop/Project/chapt8/plugins_practice/install/firstrobot_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/cuttle/Desktop/Project/chapt8/plugins_practice/install/firstrobot_navigation2:/home/cuttle/Desktop/Project/chapt8/plugins_practice/install/firstrobot_description PYTHONPATH=/home/cuttle/Desktop/Project/chapt8/plugins_practice/build/autopatrol_robot/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/cuttle/Desktop/Project/chapt8/plugins_practice/install/autopatrol_robot/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/autopatrol_robot build --build-base /home/cuttle/Desktop/Project/chapt8/plugins_practice/build/autopatrol_robot/build install --record /home/cuttle/Desktop/Project/chapt8/plugins_practice/build/autopatrol_robot/install.log --single-version-externally-managed install_data
+[1.320s] running egg_info
+[1.321s] writing ../../build/autopatrol_robot/autopatrol_robot.egg-info/PKG-INFO
+[1.322s] writing dependency_links to ../../build/autopatrol_robot/autopatrol_robot.egg-info/dependency_links.txt
+[1.323s] writing entry points to ../../build/autopatrol_robot/autopatrol_robot.egg-info/entry_points.txt
+[1.324s] writing requirements to ../../build/autopatrol_robot/autopatrol_robot.egg-info/requires.txt
+[1.324s] writing top-level names to ../../build/autopatrol_robot/autopatrol_robot.egg-info/top_level.txt
+[1.327s] reading manifest file '../../build/autopatrol_robot/autopatrol_robot.egg-info/SOURCES.txt'
+[1.327s] adding license file 'LICENSE'
+[1.328s] writing manifest file '../../build/autopatrol_robot/autopatrol_robot.egg-info/SOURCES.txt'
+[1.329s] running build
+[1.329s] running build_py
+[1.329s] running install
+[1.329s] running install_lib
+[1.330s] running install_data
+[1.330s] running install_egg_info
+[1.334s] removing '/home/cuttle/Desktop/Project/chapt8/plugins_practice/install/autopatrol_robot/lib/python3.10/site-packages/autopatrol_robot-0.0.0-py3.10.egg-info' (and everything under it)
+[1.334s] Copying ../../build/autopatrol_robot/autopatrol_robot.egg-info to /home/cuttle/Desktop/Project/chapt8/plugins_practice/install/autopatrol_robot/lib/python3.10/site-packages/autopatrol_robot-0.0.0-py3.10.egg-info
+[1.334s] running install_scripts
+[1.365s] Installing patrol_node script to /home/cuttle/Desktop/Project/chapt8/plugins_practice/install/autopatrol_robot/lib/autopatrol_robot
+[1.366s] writing list of installed files to '/home/cuttle/Desktop/Project/chapt8/plugins_practice/build/autopatrol_robot/install.log'
+[1.396s] Invoked command in '/home/cuttle/Desktop/Project/chapt8/plugins_practice/src/autopatrol_robot' returned '0': AMENT_PREFIX_PATH=/home/cuttle/Desktop/Project/chapt8/plugins_practice/install/firstrobot_navigation2:/home/cuttle/Desktop/Project/chapt8/plugins_practice/install/firstrobot_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/cuttle/Desktop/Project/chapt8/plugins_practice/install/firstrobot_navigation2:/home/cuttle/Desktop/Project/chapt8/plugins_practice/install/firstrobot_description PYTHONPATH=/home/cuttle/Desktop/Project/chapt8/plugins_practice/build/autopatrol_robot/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/cuttle/Desktop/Project/chapt8/plugins_practice/install/autopatrol_robot/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/autopatrol_robot build --build-base /home/cuttle/Desktop/Project/chapt8/plugins_practice/build/autopatrol_robot/build install --record /home/cuttle/Desktop/Project/chapt8/plugins_practice/build/autopatrol_robot/install.log --single-version-externally-managed install_data

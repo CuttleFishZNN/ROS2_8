@@ -1,0 +1,7 @@
+[01m[K/home/cuttle/Desktop/Project/chapt8/plugins_practice/src/nav2_custom_planner/src/nav2_custom_planner.cpp:[m[K In member function ‘[01m[Kvirtual nav_msgs::msg::Path nav2_custom_planner::CustomPlanner::createPlan(const PoseStamped&, const PoseStamped&)[m[K’:
+[01m[K/home/cuttle/Desktop/Project/chapt8/plugins_practice/src/nav2_custom_planner/src/nav2_custom_planner.cpp:55:43:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kstart[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+   55 |   [01;35m[Kconst geometry_msgs::msg::PoseStamped & start[m[K,
+      |   [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~[m[K
+[01m[K/home/cuttle/Desktop/Project/chapt8/plugins_practice/src/nav2_custom_planner/src/nav2_custom_planner.cpp:56:43:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kgoal[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+   56 |   [01;35m[Kconst geometry_msgs::msg::PoseStamped & goal[m[K)
+      |   [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~[m[K

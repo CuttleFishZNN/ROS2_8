@@ -1,0 +1,204 @@
+[0.000000] (-) TimerEvent: {}
+[0.000372] (-) JobUnselected: {'identifier': 'autopatrol_robot'}
+[0.000817] (-) JobUnselected: {'identifier': 'firstrobot_application'}
+[0.001107] (-) JobUnselected: {'identifier': 'firstrobot_description'}
+[0.001616] (-) JobUnselected: {'identifier': 'firstrobot_navigation2'}
+[0.001845] (nav2_custom_planner) JobQueued: {'identifier': 'nav2_custom_planner', 'dependencies': OrderedDict()}
+[0.002031] (nav2_custom_planner) JobStarted: {'identifier': 'nav2_custom_planner'}
+[0.016166] (nav2_custom_planner) JobProgress: {'identifier': 'nav2_custom_planner', 'progress': 'cmake'}
+[0.017685] (nav2_custom_planner) JobProgress: {'identifier': 'nav2_custom_planner', 'progress': 'build'}
+[0.018670] (nav2_custom_planner) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/cuttle/Desktop/Project/chapt8/plugins_practice/build/nav2_custom_planner', '--', '-j8', '-l8'], 'cwd': '/home/cuttle/Desktop/Project/chapt8/plugins_practice/build/nav2_custom_planner', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('VSCODE_CWD', '/home/cuttle/Desktop/Project/chapt8/plugins_practice'), ('VSCODE_ESM_ENTRYPOINT', 'vs/workbench/api/node/extensionHostProcess'), ('HTTPS_PROXY', 'http://192.168.30.1:7897'), ('CODEX_CI', '1'), ('LANGUAGE', 'en_US:en'), ('USER', 'cuttle'), ('LC_TIME', 'zh_CN.UTF-8'), ('CODEX_INTERNAL_ORIGINATOR_OVERRIDE', 'codex_vscode'), ('VSCODE_NLS_CONFIG', '{"userLocale":"en-us","osLocale":"en-us","resolvedLanguage":"en","defaultMessagesFile":"/usr/share/code/resources/app/out/nls.messages.json","locale":"en-us","availableLanguages":{}}'), ('VSCODE_HANDLES_UNCAUGHT_ERRORS', 'true'), ('XDG_SESSION_TYPE', 'wayland'), ('DEBUG', 'release'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/cuttle'), ('CHROME_DESKTOP', 'code.desktop'), ('OLDPWD', '/home/cuttle/Desktop/Project/chapt8/plugins_practice/src'), ('DESKTOP_SESSION', 'ubuntu'), ('NVM_BIN', '/home/cuttle/.nvm/versions/node/v22.22.2/bin'), ('NVM_INC', '/home/cuttle/.nvm/versions/node/v22.22.2/include/node'), ('VSCODE_IPC_HOOK', '/run/user/1000/vscode-bc89741c-1.11-main.sock'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('PAGER', 'cat'), ('LC_MONETARY', 'zh_CN.UTF-8'), ('LC_CTYPE', 'C.UTF-8'), ('SYSTEMD_EXEC_PID', '1388'), ('IM_CONFIG_CHECK_ENV', '1'), ('NO_COLOR', '1'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('NVM_DIR', '/home/cuttle/.nvm'), ('VSCODE_CRASH_REPORTER_PROCESS_TYPE', 'extensionHost'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/cuttle/ros2_ws/install'), ('ROS_DISTRO', 'humble'), ('GTK_IM_MODULE', 'fcitx'), ('LOGNAME', 'cuttle'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('RUST_LOG', 'warn'), ('USERNAME', 'cuttle'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('FC_FONTATIONS', '1'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/home/cuttle/.local/bin:/home/cuttle/.codex/tmp/arg0/codex-arg0PE3git:/home/cuttle/.nvm/versions/node/v22.22.2/bin:/opt/ros/humble/bin:/home/cuttle/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/home/cuttle/.vscode/extensions/openai.chatgpt-26.417.40842-linux-x64/bin/linux-x86_64'), ('SESSION_MANAGER', 'local/cuttle-virtual-machine:@/tmp/.ICE-unix/1349,unix/cuttle-virtual-machine:/tmp/.ICE-unix/1349'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'zh_CN.UTF-8'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/ab7523d6_51cd_4b78_a588_24c9655c4b71'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('GDK_BACKEND', 'wayland'), ('DISPLAY', ':0'), ('CODEX_SANDBOX_NETWORK_DISABLED', '1'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('LC_TELEPHONE', 'zh_CN.UTF-8'), ('XMODIFIERS', '@im=fcitx'), ('GH_PAGER', 'cat'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.ZTMDO3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.108'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LC_NAME', 'zh_CN.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('ELECTRON_RUN_AS_NODE', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('CODEX_THREAD_ID', '019db475-62e9-72a0-ab19-44a1ddde210c'), ('LC_MEASUREMENT', 'zh_CN.UTF-8'), ('LC_IDENTIFICATION', 'zh_CN.UTF-8'), ('GIT_PAGER', 'cat'), ('QT_IM_MODULE', 'fcitx'), ('PWD', '/home/cuttle/Desktop/Project/chapt8/plugins_practice/build/nav2_custom_planner'), ('VSCODE_CLI', '1'), ('LC_ALL', 'C.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('VSCODE_CODE_CACHE_PATH', '/home/cuttle/.config/Code/CachedData/560a9dba96f961efea7b1612916f89e5d5d4d679'), ('CLUTTER_IM_MODULE', 'fcitx'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/cuttle/.local/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('HTTP_PROXY', 'http://192.168.30.1:7897'), ('LC_NUMERIC', 'zh_CN.UTF-8'), ('LC_PAPER', 'zh_CN.UTF-8'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('ELECTRON_NO_ATTACH_CONSOLE', '1'), ('VSCODE_PID', '15470'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[0.100228] (-) TimerEvent: {}
+[0.130837] (nav2_custom_planner) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[0.200345] (-) TimerEvent: {}
+[0.300609] (-) TimerEvent: {}
+[0.385332] (nav2_custom_planner) StdoutLine: {'line': b'-- Found pluginlib: 5.1.3 (/opt/ros/humble/share/pluginlib/cmake)\n'}
+[0.400734] (-) TimerEvent: {}
+[0.421338] (nav2_custom_planner) StdoutLine: {'line': b'-- Found nav2_core: 1.1.20 (/opt/ros/humble/share/nav2_core/cmake)\n'}
+[0.463370] (nav2_custom_planner) StdoutLine: {'line': b'-- Found rosidl_generator_c: 3.1.8 (/opt/ros/humble/share/rosidl_generator_c/cmake)\n'}
+[0.466760] (nav2_custom_planner) StdoutLine: {'line': b'-- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)\n'}
+[0.485914] (nav2_custom_planner) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 3.1.8 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)\n'}
+[0.500910] (-) TimerEvent: {}
+[0.501439] (nav2_custom_planner) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[0.517415] (nav2_custom_planner) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[0.565302] (nav2_custom_planner) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)\n'}
+[0.567312] (nav2_custom_planner) StdoutLine: {'line': b'-- Found rmw_fastrtps_cpp: 6.2.10 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)\n'}
+[0.601051] (nav2_custom_planner) StdoutLine: {'line': b'-- Found TinyXML2 via Config file: TinyXML2_DIR-NOTFOUND\n'}
+[0.601410] (-) TimerEvent: {}
+[0.617943] (nav2_custom_planner) StdoutLine: {'line': b'-- Found TinyXML2 via Config file: TinyXML2_DIR-NOTFOUND\n'}
+[0.647962] (nav2_custom_planner) StdoutLine: {'line': b'-- Found TinyXML2 via Config file: TinyXML2_DIR-NOTFOUND\n'}
+[0.661666] (nav2_custom_planner) StdoutLine: {'line': b'-- Found TinyXML2 via Config file: TinyXML2_DIR-NOTFOUND\n'}
+[0.676599] (nav2_custom_planner) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_fastrtps_cpp' as default\n"}
+[0.701577] (-) TimerEvent: {}
+[0.801838] (-) TimerEvent: {}
+[0.917285] (-) TimerEvent: {}
+[1.017600] (-) TimerEvent: {}
+[1.117888] (-) TimerEvent: {}
+[1.203725] (nav2_custom_planner) StdoutLine: {'line': b'-- Ensuring Eigen3 include directory is part of orocos-kdl CMake target\n'}
+[1.218048] (-) TimerEvent: {}
+[1.318321] (-) TimerEvent: {}
+[1.321225] (nav2_custom_planner) StdoutLine: {'line': b'-- Found ament_lint_auto: 0.12.15 (/opt/ros/humble/share/ament_lint_auto/cmake)\n'}
+[1.418530] (-) TimerEvent: {}
+[1.518956] (-) TimerEvent: {}
+[1.614458] (nav2_custom_planner) StdoutLine: {'line': b"-- Added test 'cppcheck' to perform static code analysis on C / C++ code\n"}
+[1.614921] (nav2_custom_planner) StdoutLine: {'line': b'-- Configured cppcheck include dirs: /home/cuttle/Desktop/Project/chapt8/plugins_practice/src/nav2_custom_planner/include\n'}
+[1.615185] (nav2_custom_planner) StdoutLine: {'line': b'-- Configured cppcheck exclude dirs and/or files: \n'}
+[1.615667] (nav2_custom_planner) StdoutLine: {'line': b"-- Added test 'lint_cmake' to check CMake code style\n"}
+[1.616865] (nav2_custom_planner) StdoutLine: {'line': b"-- Added test 'uncrustify' to check C / C++ code style\n"}
+[1.617023] (nav2_custom_planner) StdoutLine: {'line': b'-- Configured uncrustify additional arguments: \n'}
+[1.617379] (nav2_custom_planner) StdoutLine: {'line': b"-- Added test 'xmllint' to check XML markup files\n"}
+[1.618394] (nav2_custom_planner) StdoutLine: {'line': b'-- Configuring done\n'}
+[1.620258] (-) TimerEvent: {}
+[1.720668] (-) TimerEvent: {}
+[1.730585] (nav2_custom_planner) StdoutLine: {'line': b'-- Generating done\n'}
+[1.748470] (nav2_custom_planner) StdoutLine: {'line': b'-- Build files have been written to: /home/cuttle/Desktop/Project/chapt8/plugins_practice/build/nav2_custom_planner\n'}
+[1.809036] (nav2_custom_planner) StdoutLine: {'line': b'Consolidate compiler generated dependencies of target nav2_custom_planner_plugin\n'}
+[1.820902] (-) TimerEvent: {}
+[1.834409] (nav2_custom_planner) StdoutLine: {'line': b'[ 50%] Building CXX object CMakeFiles/nav2_custom_planner_plugin.dir/src/nav2_custom_planner.cpp.o\n'}
+[1.921163] (-) TimerEvent: {}
+[2.021701] (-) TimerEvent: {}
+[2.122177] (-) TimerEvent: {}
+[2.223185] (-) TimerEvent: {}
+[2.323506] (-) TimerEvent: {}
+[2.423872] (-) TimerEvent: {}
+[2.524219] (-) TimerEvent: {}
+[2.624516] (-) TimerEvent: {}
+[2.724869] (-) TimerEvent: {}
+[2.825193] (-) TimerEvent: {}
+[2.925472] (-) TimerEvent: {}
+[3.025744] (-) TimerEvent: {}
+[3.125997] (-) TimerEvent: {}
+[3.226281] (-) TimerEvent: {}
+[3.326623] (-) TimerEvent: {}
+[3.426945] (-) TimerEvent: {}
+[3.527295] (-) TimerEvent: {}
+[3.627588] (-) TimerEvent: {}
+[3.727873] (-) TimerEvent: {}
+[3.828174] (-) TimerEvent: {}
+[3.928473] (-) TimerEvent: {}
+[4.028781] (-) TimerEvent: {}
+[4.129078] (-) TimerEvent: {}
+[4.229398] (-) TimerEvent: {}
+[4.329723] (-) TimerEvent: {}
+[4.429989] (-) TimerEvent: {}
+[4.530346] (-) TimerEvent: {}
+[4.630617] (-) TimerEvent: {}
+[4.730909] (-) TimerEvent: {}
+[4.831260] (-) TimerEvent: {}
+[4.931582] (-) TimerEvent: {}
+[5.033164] (-) TimerEvent: {}
+[5.133438] (-) TimerEvent: {}
+[5.233726] (-) TimerEvent: {}
+[5.334004] (-) TimerEvent: {}
+[5.434335] (-) TimerEvent: {}
+[5.534631] (-) TimerEvent: {}
+[5.634912] (-) TimerEvent: {}
+[5.735184] (-) TimerEvent: {}
+[5.835479] (-) TimerEvent: {}
+[5.935744] (-) TimerEvent: {}
+[6.035982] (-) TimerEvent: {}
+[6.136312] (-) TimerEvent: {}
+[6.236613] (-) TimerEvent: {}
+[6.337116] (-) TimerEvent: {}
+[6.437395] (-) TimerEvent: {}
+[6.537666] (-) TimerEvent: {}
+[6.637952] (-) TimerEvent: {}
+[6.738261] (-) TimerEvent: {}
+[6.838640] (-) TimerEvent: {}
+[6.939231] (-) TimerEvent: {}
+[7.039545] (-) TimerEvent: {}
+[7.139908] (-) TimerEvent: {}
+[7.240195] (-) TimerEvent: {}
+[7.340524] (-) TimerEvent: {}
+[7.440944] (-) TimerEvent: {}
+[7.541466] (-) TimerEvent: {}
+[7.641869] (-) TimerEvent: {}
+[7.742174] (-) TimerEvent: {}
+[7.842501] (-) TimerEvent: {}
+[7.942864] (-) TimerEvent: {}
+[8.043242] (-) TimerEvent: {}
+[8.143805] (-) TimerEvent: {}
+[8.244145] (-) TimerEvent: {}
+[8.344564] (-) TimerEvent: {}
+[8.444872] (-) TimerEvent: {}
+[8.545143] (-) TimerEvent: {}
+[8.645440] (-) TimerEvent: {}
+[8.745729] (-) TimerEvent: {}
+[8.846068] (-) TimerEvent: {}
+[8.946416] (-) TimerEvent: {}
+[9.046720] (-) TimerEvent: {}
+[9.147039] (-) TimerEvent: {}
+[9.247351] (-) TimerEvent: {}
+[9.347615] (-) TimerEvent: {}
+[9.447936] (-) TimerEvent: {}
+[9.548235] (-) TimerEvent: {}
+[9.648490] (-) TimerEvent: {}
+[9.748752] (-) TimerEvent: {}
+[9.849030] (-) TimerEvent: {}
+[9.949332] (-) TimerEvent: {}
+[10.049610] (-) TimerEvent: {}
+[10.149871] (-) TimerEvent: {}
+[10.250135] (-) TimerEvent: {}
+[10.350437] (-) TimerEvent: {}
+[10.450712] (-) TimerEvent: {}
+[10.554152] (-) TimerEvent: {}
+[10.654415] (-) TimerEvent: {}
+[10.754699] (-) TimerEvent: {}
+[10.854986] (-) TimerEvent: {}
+[10.955348] (-) TimerEvent: {}
+[11.055789] (-) TimerEvent: {}
+[11.156085] (-) TimerEvent: {}
+[11.256385] (-) TimerEvent: {}
+[11.356746] (-) TimerEvent: {}
+[11.457024] (-) TimerEvent: {}
+[11.558154] (-) TimerEvent: {}
+[11.658421] (-) TimerEvent: {}
+[11.758705] (-) TimerEvent: {}
+[11.859029] (-) TimerEvent: {}
+[11.959380] (-) TimerEvent: {}
+[12.059665] (-) TimerEvent: {}
+[12.159948] (-) TimerEvent: {}
+[12.260865] (-) TimerEvent: {}
+[12.361250] (-) TimerEvent: {}
+[12.461526] (-) TimerEvent: {}
+[12.562015] (-) TimerEvent: {}
+[12.662493] (-) TimerEvent: {}
+[12.762835] (-) TimerEvent: {}
+[12.863139] (-) TimerEvent: {}
+[12.963511] (-) TimerEvent: {}
+[13.016264] (nav2_custom_planner) StdoutLine: {'line': b'[100%] Linking CXX shared library libnav2_custom_planner_plugin.so\n'}
+[13.063659] (-) TimerEvent: {}
+[13.163955] (-) TimerEvent: {}
+[13.264396] (-) TimerEvent: {}
+[13.364686] (-) TimerEvent: {}
+[13.424345] (nav2_custom_planner) StdoutLine: {'line': b'[100%] Built target nav2_custom_planner_plugin\n'}
+[13.439890] (nav2_custom_planner) CommandEnded: {'returncode': 0}
+[13.441309] (nav2_custom_planner) JobProgress: {'identifier': 'nav2_custom_planner', 'progress': 'install'}
+[13.454545] (nav2_custom_planner) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/cuttle/Desktop/Project/chapt8/plugins_practice/build/nav2_custom_planner'], 'cwd': '/home/cuttle/Desktop/Project/chapt8/plugins_practice/build/nav2_custom_planner', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('VSCODE_CWD', '/home/cuttle/Desktop/Project/chapt8/plugins_practice'), ('VSCODE_ESM_ENTRYPOINT', 'vs/workbench/api/node/extensionHostProcess'), ('HTTPS_PROXY', 'http://192.168.30.1:7897'), ('CODEX_CI', '1'), ('LANGUAGE', 'en_US:en'), ('USER', 'cuttle'), ('LC_TIME', 'zh_CN.UTF-8'), ('CODEX_INTERNAL_ORIGINATOR_OVERRIDE', 'codex_vscode'), ('VSCODE_NLS_CONFIG', '{"userLocale":"en-us","osLocale":"en-us","resolvedLanguage":"en","defaultMessagesFile":"/usr/share/code/resources/app/out/nls.messages.json","locale":"en-us","availableLanguages":{}}'), ('VSCODE_HANDLES_UNCAUGHT_ERRORS', 'true'), ('XDG_SESSION_TYPE', 'wayland'), ('DEBUG', 'release'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/cuttle'), ('CHROME_DESKTOP', 'code.desktop'), ('OLDPWD', '/home/cuttle/Desktop/Project/chapt8/plugins_practice/src'), ('DESKTOP_SESSION', 'ubuntu'), ('NVM_BIN', '/home/cuttle/.nvm/versions/node/v22.22.2/bin'), ('NVM_INC', '/home/cuttle/.nvm/versions/node/v22.22.2/include/node'), ('VSCODE_IPC_HOOK', '/run/user/1000/vscode-bc89741c-1.11-main.sock'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('PAGER', 'cat'), ('LC_MONETARY', 'zh_CN.UTF-8'), ('LC_CTYPE', 'C.UTF-8'), ('SYSTEMD_EXEC_PID', '1388'), ('IM_CONFIG_CHECK_ENV', '1'), ('NO_COLOR', '1'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('NVM_DIR', '/home/cuttle/.nvm'), ('VSCODE_CRASH_REPORTER_PROCESS_TYPE', 'extensionHost'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/cuttle/ros2_ws/install'), ('ROS_DISTRO', 'humble'), ('GTK_IM_MODULE', 'fcitx'), ('LOGNAME', 'cuttle'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('RUST_LOG', 'warn'), ('USERNAME', 'cuttle'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('FC_FONTATIONS', '1'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/home/cuttle/.local/bin:/home/cuttle/.codex/tmp/arg0/codex-arg0PE3git:/home/cuttle/.nvm/versions/node/v22.22.2/bin:/opt/ros/humble/bin:/home/cuttle/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/home/cuttle/.vscode/extensions/openai.chatgpt-26.417.40842-linux-x64/bin/linux-x86_64'), ('SESSION_MANAGER', 'local/cuttle-virtual-machine:@/tmp/.ICE-unix/1349,unix/cuttle-virtual-machine:/tmp/.ICE-unix/1349'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'zh_CN.UTF-8'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/ab7523d6_51cd_4b78_a588_24c9655c4b71'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('GDK_BACKEND', 'wayland'), ('DISPLAY', ':0'), ('CODEX_SANDBOX_NETWORK_DISABLED', '1'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('LC_TELEPHONE', 'zh_CN.UTF-8'), ('XMODIFIERS', '@im=fcitx'), ('GH_PAGER', 'cat'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.ZTMDO3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.108'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LC_NAME', 'zh_CN.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('ELECTRON_RUN_AS_NODE', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('CODEX_THREAD_ID', '019db475-62e9-72a0-ab19-44a1ddde210c'), ('LC_MEASUREMENT', 'zh_CN.UTF-8'), ('LC_IDENTIFICATION', 'zh_CN.UTF-8'), ('GIT_PAGER', 'cat'), ('QT_IM_MODULE', 'fcitx'), ('PWD', '/home/cuttle/Desktop/Project/chapt8/plugins_practice/build/nav2_custom_planner'), ('VSCODE_CLI', '1'), ('LC_ALL', 'C.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('VSCODE_CODE_CACHE_PATH', '/home/cuttle/.config/Code/CachedData/560a9dba96f961efea7b1612916f89e5d5d4d679'), ('CLUTTER_IM_MODULE', 'fcitx'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/cuttle/.local/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('HTTP_PROXY', 'http://192.168.30.1:7897'), ('LC_NUMERIC', 'zh_CN.UTF-8'), ('LC_PAPER', 'zh_CN.UTF-8'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('ELECTRON_NO_ATTACH_CONSOLE', '1'), ('VSCODE_PID', '15470'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[13.464837] (-) TimerEvent: {}
+[13.466880] (nav2_custom_planner) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[13.467823] (nav2_custom_planner) StdoutLine: {'line': b'-- Installing: /home/cuttle/Desktop/Project/chapt8/plugins_practice/install/nav2_custom_planner/lib/libnav2_custom_planner_plugin.so\n'}
+[13.468621] (nav2_custom_planner) StdoutLine: {'line': b'-- Set runtime path of "/home/cuttle/Desktop/Project/chapt8/plugins_practice/install/nav2_custom_planner/lib/libnav2_custom_planner_plugin.so" to ""\n'}
+[13.469488] (nav2_custom_planner) StdoutLine: {'line': b'-- Up-to-date: /home/cuttle/Desktop/Project/chapt8/plugins_practice/install/nav2_custom_planner/include/\n'}
+[13.469581] (nav2_custom_planner) StdoutLine: {'line': b'-- Up-to-date: /home/cuttle/Desktop/Project/chapt8/plugins_practice/install/nav2_custom_planner/include//nav2_custom_planner\n'}
+[13.470552] (nav2_custom_planner) StdoutLine: {'line': b'-- Installing: /home/cuttle/Desktop/Project/chapt8/plugins_practice/install/nav2_custom_planner/include//nav2_custom_planner/nav2_custom_planner.hpp\n'}
+[13.470659] (nav2_custom_planner) StdoutLine: {'line': b'-- Up-to-date: /home/cuttle/Desktop/Project/chapt8/plugins_practice/install/nav2_custom_planner/share/nav2_custom_planner/custom_planner_plugin.xml\n'}
+[13.470778] (nav2_custom_planner) StdoutLine: {'line': b'-- Installing: /home/cuttle/Desktop/Project/chapt8/plugins_practice/install/nav2_custom_planner/share/ament_index/resource_index/package_run_dependencies/nav2_custom_planner\n'}
+[13.470890] (nav2_custom_planner) StdoutLine: {'line': b'-- Up-to-date: /home/cuttle/Desktop/Project/chapt8/plugins_practice/install/nav2_custom_planner/share/ament_index/resource_index/parent_prefix_path/nav2_custom_planner\n'}
+[13.470992] (nav2_custom_planner) StdoutLine: {'line': b'-- Up-to-date: /home/cuttle/Desktop/Project/chapt8/plugins_practice/install/nav2_custom_planner/share/nav2_custom_planner/environment/ament_prefix_path.sh\n'}
+[13.471064] (nav2_custom_planner) StdoutLine: {'line': b'-- Installing: /home/cuttle/Desktop/Project/chapt8/plugins_practice/install/nav2_custom_planner/share/nav2_custom_planner/environment/ament_prefix_path.dsv\n'}
+[13.471153] (nav2_custom_planner) StdoutLine: {'line': b'-- Up-to-date: /home/cuttle/Desktop/Project/chapt8/plugins_practice/install/nav2_custom_planner/share/nav2_custom_planner/environment/path.sh\n'}
+[13.471224] (nav2_custom_planner) StdoutLine: {'line': b'-- Installing: /home/cuttle/Desktop/Project/chapt8/plugins_practice/install/nav2_custom_planner/share/nav2_custom_planner/environment/path.dsv\n'}
+[13.471498] (nav2_custom_planner) StdoutLine: {'line': b'-- Up-to-date: /home/cuttle/Desktop/Project/chapt8/plugins_practice/install/nav2_custom_planner/share/nav2_custom_planner/local_setup.bash\n'}
+[13.471615] (nav2_custom_planner) StdoutLine: {'line': b'-- Up-to-date: /home/cuttle/Desktop/Project/chapt8/plugins_practice/install/nav2_custom_planner/share/nav2_custom_planner/local_setup.sh\n'}
+[13.471703] (nav2_custom_planner) StdoutLine: {'line': b'-- Up-to-date: /home/cuttle/Desktop/Project/chapt8/plugins_practice/install/nav2_custom_planner/share/nav2_custom_planner/local_setup.zsh\n'}
+[13.471775] (nav2_custom_planner) StdoutLine: {'line': b'-- Installing: /home/cuttle/Desktop/Project/chapt8/plugins_practice/install/nav2_custom_planner/share/nav2_custom_planner/local_setup.dsv\n'}
+[13.473316] (nav2_custom_planner) StdoutLine: {'line': b'-- Installing: /home/cuttle/Desktop/Project/chapt8/plugins_practice/install/nav2_custom_planner/share/nav2_custom_planner/package.dsv\n'}
+[13.473528] (nav2_custom_planner) StdoutLine: {'line': b'-- Up-to-date: /home/cuttle/Desktop/Project/chapt8/plugins_practice/install/nav2_custom_planner/share/ament_index/resource_index/packages/nav2_custom_planner\n'}
+[13.473662] (nav2_custom_planner) StdoutLine: {'line': b'-- Up-to-date: /home/cuttle/Desktop/Project/chapt8/plugins_practice/install/nav2_custom_planner/share/ament_index/resource_index/nav2_core__pluginlib__plugin/nav2_custom_planner\n'}
+[13.473791] (nav2_custom_planner) StdoutLine: {'line': b'-- Up-to-date: /home/cuttle/Desktop/Project/chapt8/plugins_practice/install/nav2_custom_planner/share/nav2_custom_planner/cmake/nav2_custom_plannerConfig.cmake\n'}
+[13.473915] (nav2_custom_planner) StdoutLine: {'line': b'-- Up-to-date: /home/cuttle/Desktop/Project/chapt8/plugins_practice/install/nav2_custom_planner/share/nav2_custom_planner/cmake/nav2_custom_plannerConfig-version.cmake\n'}
+[13.475017] (nav2_custom_planner) StdoutLine: {'line': b'-- Installing: /home/cuttle/Desktop/Project/chapt8/plugins_practice/install/nav2_custom_planner/share/nav2_custom_planner/package.xml\n'}
+[13.476364] (nav2_custom_planner) CommandEnded: {'returncode': 0}
+[13.510585] (nav2_custom_planner) JobEnded: {'identifier': 'nav2_custom_planner', 'rc': 0}
+[13.512506] (-) EventReactorShutdown: {}

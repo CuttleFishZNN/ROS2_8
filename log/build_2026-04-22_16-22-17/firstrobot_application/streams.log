@@ -1,0 +1,49 @@
+[2.653s] Invoking command in '/home/cuttle/Desktop/Project/chapt8/plugins_practice/src/firstrobot_application': PYTHONPATH=/home/cuttle/Desktop/Project/chapt8/plugins_practice/build/firstrobot_application/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/cuttle/Desktop/Project/chapt8/plugins_practice/install/firstrobot_application/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/firstrobot_application build --build-base /home/cuttle/Desktop/Project/chapt8/plugins_practice/build/firstrobot_application/build install --record /home/cuttle/Desktop/Project/chapt8/plugins_practice/build/firstrobot_application/install.log --single-version-externally-managed install_data
+[3.107s] running egg_info
+[3.110s] creating ../../build/firstrobot_application/firstrobot_application.egg-info
+[3.110s] writing ../../build/firstrobot_application/firstrobot_application.egg-info/PKG-INFO
+[3.111s] writing dependency_links to ../../build/firstrobot_application/firstrobot_application.egg-info/dependency_links.txt
+[3.112s] writing entry points to ../../build/firstrobot_application/firstrobot_application.egg-info/entry_points.txt
+[3.112s] writing requirements to ../../build/firstrobot_application/firstrobot_application.egg-info/requires.txt
+[3.112s] writing top-level names to ../../build/firstrobot_application/firstrobot_application.egg-info/top_level.txt
+[3.112s] writing manifest file '../../build/firstrobot_application/firstrobot_application.egg-info/SOURCES.txt'
+[3.120s] reading manifest file '../../build/firstrobot_application/firstrobot_application.egg-info/SOURCES.txt'
+[3.122s] writing manifest file '../../build/firstrobot_application/firstrobot_application.egg-info/SOURCES.txt'
+[3.128s] running build
+[3.128s] running build_py
+[3.128s] creating /home/cuttle/Desktop/Project/chapt8/plugins_practice/build/firstrobot_application/build
+[3.128s] creating /home/cuttle/Desktop/Project/chapt8/plugins_practice/build/firstrobot_application/build/lib
+[3.128s] creating /home/cuttle/Desktop/Project/chapt8/plugins_practice/build/firstrobot_application/build/lib/firstrobot_application
+[3.128s] copying firstrobot_application/__init__.py -> /home/cuttle/Desktop/Project/chapt8/plugins_practice/build/firstrobot_application/build/lib/firstrobot_application
+[3.128s] copying firstrobot_application/get_robot_pose.py -> /home/cuttle/Desktop/Project/chapt8/plugins_practice/build/firstrobot_application/build/lib/firstrobot_application
+[3.128s] copying firstrobot_application/waypoint_follow.py -> /home/cuttle/Desktop/Project/chapt8/plugins_practice/build/firstrobot_application/build/lib/firstrobot_application
+[3.128s] copying firstrobot_application/init_robot_pose.py -> /home/cuttle/Desktop/Project/chapt8/plugins_practice/build/firstrobot_application/build/lib/firstrobot_application
+[3.128s] copying firstrobot_application/nav_to_pose.py -> /home/cuttle/Desktop/Project/chapt8/plugins_practice/build/firstrobot_application/build/lib/firstrobot_application
+[3.128s] running install
+[3.129s] running install_lib
+[3.129s] creating /home/cuttle/Desktop/Project/chapt8/plugins_practice/install/firstrobot_application/lib/python3.10/site-packages/firstrobot_application
+[3.129s] copying /home/cuttle/Desktop/Project/chapt8/plugins_practice/build/firstrobot_application/build/lib/firstrobot_application/__init__.py -> /home/cuttle/Desktop/Project/chapt8/plugins_practice/install/firstrobot_application/lib/python3.10/site-packages/firstrobot_application
+[3.135s] copying /home/cuttle/Desktop/Project/chapt8/plugins_practice/build/firstrobot_application/build/lib/firstrobot_application/get_robot_pose.py -> /home/cuttle/Desktop/Project/chapt8/plugins_practice/install/firstrobot_application/lib/python3.10/site-packages/firstrobot_application
+[3.135s] copying /home/cuttle/Desktop/Project/chapt8/plugins_practice/build/firstrobot_application/build/lib/firstrobot_application/waypoint_follow.py -> /home/cuttle/Desktop/Project/chapt8/plugins_practice/install/firstrobot_application/lib/python3.10/site-packages/firstrobot_application
+[3.136s] copying /home/cuttle/Desktop/Project/chapt8/plugins_practice/build/firstrobot_application/build/lib/firstrobot_application/init_robot_pose.py -> /home/cuttle/Desktop/Project/chapt8/plugins_practice/install/firstrobot_application/lib/python3.10/site-packages/firstrobot_application
+[3.136s] copying /home/cuttle/Desktop/Project/chapt8/plugins_practice/build/firstrobot_application/build/lib/firstrobot_application/nav_to_pose.py -> /home/cuttle/Desktop/Project/chapt8/plugins_practice/install/firstrobot_application/lib/python3.10/site-packages/firstrobot_application
+[3.147s] byte-compiling /home/cuttle/Desktop/Project/chapt8/plugins_practice/install/firstrobot_application/lib/python3.10/site-packages/firstrobot_application/__init__.py to __init__.cpython-310.pyc
+[3.147s] byte-compiling /home/cuttle/Desktop/Project/chapt8/plugins_practice/install/firstrobot_application/lib/python3.10/site-packages/firstrobot_application/get_robot_pose.py to get_robot_pose.cpython-310.pyc
+[3.150s] byte-compiling /home/cuttle/Desktop/Project/chapt8/plugins_practice/install/firstrobot_application/lib/python3.10/site-packages/firstrobot_application/waypoint_follow.py to waypoint_follow.cpython-310.pyc
+[3.151s] byte-compiling /home/cuttle/Desktop/Project/chapt8/plugins_practice/install/firstrobot_application/lib/python3.10/site-packages/firstrobot_application/init_robot_pose.py to init_robot_pose.cpython-310.pyc
+[3.151s] byte-compiling /home/cuttle/Desktop/Project/chapt8/plugins_practice/install/firstrobot_application/lib/python3.10/site-packages/firstrobot_application/nav_to_pose.py to nav_to_pose.cpython-310.pyc
+[3.151s] running install_data
+[3.151s] creating /home/cuttle/Desktop/Project/chapt8/plugins_practice/install/firstrobot_application/share/ament_index
+[3.151s] creating /home/cuttle/Desktop/Project/chapt8/plugins_practice/install/firstrobot_application/share/ament_index/resource_index
+[3.151s] creating /home/cuttle/Desktop/Project/chapt8/plugins_practice/install/firstrobot_application/share/ament_index/resource_index/packages
+[3.152s] copying resource/firstrobot_application -> /home/cuttle/Desktop/Project/chapt8/plugins_practice/install/firstrobot_application/share/ament_index/resource_index/packages
+[3.152s] copying package.xml -> /home/cuttle/Desktop/Project/chapt8/plugins_practice/install/firstrobot_application/share/firstrobot_application
+[3.152s] running install_egg_info
+[3.156s] Copying ../../build/firstrobot_application/firstrobot_application.egg-info to /home/cuttle/Desktop/Project/chapt8/plugins_practice/install/firstrobot_application/lib/python3.10/site-packages/firstrobot_application-0.0.0-py3.10.egg-info
+[3.158s] running install_scripts
+[3.207s] Installing get_robot_pose script to /home/cuttle/Desktop/Project/chapt8/plugins_practice/install/firstrobot_application/lib/firstrobot_application
+[3.208s] Installing init_robot_pose script to /home/cuttle/Desktop/Project/chapt8/plugins_practice/install/firstrobot_application/lib/firstrobot_application
+[3.208s] Installing nav_to_pose script to /home/cuttle/Desktop/Project/chapt8/plugins_practice/install/firstrobot_application/lib/firstrobot_application
+[3.209s] Installing waypoint_follow script to /home/cuttle/Desktop/Project/chapt8/plugins_practice/install/firstrobot_application/lib/firstrobot_application
+[3.209s] writing list of installed files to '/home/cuttle/Desktop/Project/chapt8/plugins_practice/build/firstrobot_application/install.log'
+[3.263s] Invoked command in '/home/cuttle/Desktop/Project/chapt8/plugins_practice/src/firstrobot_application' returned '0': PYTHONPATH=/home/cuttle/Desktop/Project/chapt8/plugins_practice/build/firstrobot_application/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/cuttle/Desktop/Project/chapt8/plugins_practice/install/firstrobot_application/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/firstrobot_application build --build-base /home/cuttle/Desktop/Project/chapt8/plugins_practice/build/firstrobot_application/build install --record /home/cuttle/Desktop/Project/chapt8/plugins_practice/build/firstrobot_application/install.log --single-version-externally-managed install_data

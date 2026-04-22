@@ -1,0 +1,9 @@
+[35m[1mConsolidate compiler generated dependencies of target nav2_custom_planner_plugin[0m
+[ 50%] [32mBuilding CXX object CMakeFiles/nav2_custom_planner_plugin.dir/src/nav2_custom_planner.cpp.o[0m
+[01m[K/home/cuttle/Desktop/Project/chapt8/plugins_practice/src/nav2_custom_planner/src/nav2_custom_planner.cpp:[m[K In member function ‘[01m[Kvirtual nav_msgs::msg::Path nav2_custom_planner::CustomPlanner::createPlan(const PoseStamped&, const PoseStamped&)[m[K’:
+[01m[K/home/cuttle/Desktop/Project/chapt8/plugins_practice/src/nav2_custom_planner/src/nav2_custom_planner.cpp:131:26:[m[K [01;31m[Kerror: [m[K‘[01m[KPlannerException[m[K’ is not a member of ‘[01m[Knav2_core[m[K’
+  131 |         throw nav2_core::[01;31m[KPlannerException[m[K(
+      |                          [01;31m[K^~~~~~~~~~~~~~~~[m[K
+gmake[2]: *** [CMakeFiles/nav2_custom_planner_plugin.dir/build.make:76: CMakeFiles/nav2_custom_planner_plugin.dir/src/nav2_custom_planner.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/nav2_custom_planner_plugin.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

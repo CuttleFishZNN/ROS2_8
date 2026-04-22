@@ -1,0 +1,43 @@
+[1.402s] Invoking command in '/home/cuttle/Desktop/Project/chapt8/plugins_practice/src/autopatrol_robot': AMENT_PREFIX_PATH=/home/cuttle/Desktop/Project/chapt8/plugins_practice/install/firstrobot_navigation2:/home/cuttle/Desktop/Project/chapt8/plugins_practice/install/firstrobot_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/cuttle/Desktop/Project/chapt8/plugins_practice/install/firstrobot_navigation2:/home/cuttle/Desktop/Project/chapt8/plugins_practice/install/firstrobot_description PYTHONPATH=/home/cuttle/Desktop/Project/chapt8/plugins_practice/build/autopatrol_robot/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/cuttle/Desktop/Project/chapt8/plugins_practice/install/autopatrol_robot/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/autopatrol_robot build --build-base /home/cuttle/Desktop/Project/chapt8/plugins_practice/build/autopatrol_robot/build install --record /home/cuttle/Desktop/Project/chapt8/plugins_practice/build/autopatrol_robot/install.log --single-version-externally-managed install_data
+[1.817s] running egg_info
+[1.818s] creating ../../build/autopatrol_robot/autopatrol_robot.egg-info
+[1.819s] writing ../../build/autopatrol_robot/autopatrol_robot.egg-info/PKG-INFO
+[1.820s] writing dependency_links to ../../build/autopatrol_robot/autopatrol_robot.egg-info/dependency_links.txt
+[1.820s] writing entry points to ../../build/autopatrol_robot/autopatrol_robot.egg-info/entry_points.txt
+[1.820s] writing requirements to ../../build/autopatrol_robot/autopatrol_robot.egg-info/requires.txt
+[1.820s] writing top-level names to ../../build/autopatrol_robot/autopatrol_robot.egg-info/top_level.txt
+[1.821s] writing manifest file '../../build/autopatrol_robot/autopatrol_robot.egg-info/SOURCES.txt'
+[1.822s] reading manifest file '../../build/autopatrol_robot/autopatrol_robot.egg-info/SOURCES.txt'
+[1.822s] adding license file 'LICENSE'
+[1.823s] writing manifest file '../../build/autopatrol_robot/autopatrol_robot.egg-info/SOURCES.txt'
+[1.824s] running build
+[1.824s] running build_py
+[1.824s] creating /home/cuttle/Desktop/Project/chapt8/plugins_practice/build/autopatrol_robot/build
+[1.824s] creating /home/cuttle/Desktop/Project/chapt8/plugins_practice/build/autopatrol_robot/build/lib
+[1.825s] creating /home/cuttle/Desktop/Project/chapt8/plugins_practice/build/autopatrol_robot/build/lib/autopatrol_robot
+[1.825s] copying autopatrol_robot/patrol_node.py -> /home/cuttle/Desktop/Project/chapt8/plugins_practice/build/autopatrol_robot/build/lib/autopatrol_robot
+[1.825s] copying autopatrol_robot/__init__.py -> /home/cuttle/Desktop/Project/chapt8/plugins_practice/build/autopatrol_robot/build/lib/autopatrol_robot
+[1.825s] running install
+[1.825s] running install_lib
+[1.828s] creating /home/cuttle/Desktop/Project/chapt8/plugins_practice/install/autopatrol_robot/lib/python3.10/site-packages/autopatrol_robot
+[1.829s] copying /home/cuttle/Desktop/Project/chapt8/plugins_practice/build/autopatrol_robot/build/lib/autopatrol_robot/patrol_node.py -> /home/cuttle/Desktop/Project/chapt8/plugins_practice/install/autopatrol_robot/lib/python3.10/site-packages/autopatrol_robot
+[1.829s] copying /home/cuttle/Desktop/Project/chapt8/plugins_practice/build/autopatrol_robot/build/lib/autopatrol_robot/__init__.py -> /home/cuttle/Desktop/Project/chapt8/plugins_practice/install/autopatrol_robot/lib/python3.10/site-packages/autopatrol_robot
+[1.829s] byte-compiling /home/cuttle/Desktop/Project/chapt8/plugins_practice/install/autopatrol_robot/lib/python3.10/site-packages/autopatrol_robot/patrol_node.py to patrol_node.cpython-310.pyc
+[1.830s] byte-compiling /home/cuttle/Desktop/Project/chapt8/plugins_practice/install/autopatrol_robot/lib/python3.10/site-packages/autopatrol_robot/__init__.py to __init__.cpython-310.pyc
+[1.830s] running install_data
+[1.832s] creating /home/cuttle/Desktop/Project/chapt8/plugins_practice/install/autopatrol_robot/share/ament_index
+[1.833s] creating /home/cuttle/Desktop/Project/chapt8/plugins_practice/install/autopatrol_robot/share/ament_index/resource_index
+[1.833s] creating /home/cuttle/Desktop/Project/chapt8/plugins_practice/install/autopatrol_robot/share/ament_index/resource_index/packages
+[1.833s] copying resource/autopatrol_robot -> /home/cuttle/Desktop/Project/chapt8/plugins_practice/install/autopatrol_robot/share/ament_index/resource_index/packages
+[1.833s] copying package.xml -> /home/cuttle/Desktop/Project/chapt8/plugins_practice/install/autopatrol_robot/share/autopatrol_robot
+[1.833s] creating /home/cuttle/Desktop/Project/chapt8/plugins_practice/install/autopatrol_robot/share/autopatrol_robot/config
+[1.833s] copying config/patrol_config.yaml -> /home/cuttle/Desktop/Project/chapt8/plugins_practice/install/autopatrol_robot/share/autopatrol_robot/config
+[1.833s] creating /home/cuttle/Desktop/Project/chapt8/plugins_practice/install/autopatrol_robot/share/autopatrol_robot/launch
+[1.833s] copying launch/autopatrol.launch.py -> /home/cuttle/Desktop/Project/chapt8/plugins_practice/install/autopatrol_robot/share/autopatrol_robot/launch
+[1.833s] copying launch/patrol.launch.py -> /home/cuttle/Desktop/Project/chapt8/plugins_practice/install/autopatrol_robot/share/autopatrol_robot/launch
+[1.833s] running install_egg_info
+[1.836s] Copying ../../build/autopatrol_robot/autopatrol_robot.egg-info to /home/cuttle/Desktop/Project/chapt8/plugins_practice/install/autopatrol_robot/lib/python3.10/site-packages/autopatrol_robot-0.0.0-py3.10.egg-info
+[1.836s] running install_scripts
+[1.866s] Installing patrol_node script to /home/cuttle/Desktop/Project/chapt8/plugins_practice/install/autopatrol_robot/lib/autopatrol_robot
+[1.866s] writing list of installed files to '/home/cuttle/Desktop/Project/chapt8/plugins_practice/build/autopatrol_robot/install.log'
+[1.897s] Invoked command in '/home/cuttle/Desktop/Project/chapt8/plugins_practice/src/autopatrol_robot' returned '0': AMENT_PREFIX_PATH=/home/cuttle/Desktop/Project/chapt8/plugins_practice/install/firstrobot_navigation2:/home/cuttle/Desktop/Project/chapt8/plugins_practice/install/firstrobot_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/cuttle/Desktop/Project/chapt8/plugins_practice/install/firstrobot_navigation2:/home/cuttle/Desktop/Project/chapt8/plugins_practice/install/firstrobot_description PYTHONPATH=/home/cuttle/Desktop/Project/chapt8/plugins_practice/build/autopatrol_robot/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/cuttle/Desktop/Project/chapt8/plugins_practice/install/autopatrol_robot/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/autopatrol_robot build --build-base /home/cuttle/Desktop/Project/chapt8/plugins_practice/build/autopatrol_robot/build install --record /home/cuttle/Desktop/Project/chapt8/plugins_practice/build/autopatrol_robot/install.log --single-version-externally-managed install_data

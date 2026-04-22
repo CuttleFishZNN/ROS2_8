@@ -1,0 +1,114 @@
+[0.000000] (-) TimerEvent: {}
+[0.000475] (-) JobUnselected: {'identifier': 'autopatrol_robot'}
+[0.000799] (-) JobUnselected: {'identifier': 'firstrobot_application'}
+[0.001590] (-) JobUnselected: {'identifier': 'firstrobot_description'}
+[0.001843] (-) JobUnselected: {'identifier': 'firstrobot_navigation2'}
+[0.002120] (-) JobUnselected: {'identifier': 'nav2_custom_planner'}
+[0.002284] (nav2_custom_controller) JobQueued: {'identifier': 'nav2_custom_controller', 'dependencies': OrderedDict()}
+[0.002383] (nav2_custom_controller) JobStarted: {'identifier': 'nav2_custom_controller'}
+[0.015865] (nav2_custom_controller) JobProgress: {'identifier': 'nav2_custom_controller', 'progress': 'cmake'}
+[0.017497] (nav2_custom_controller) JobProgress: {'identifier': 'nav2_custom_controller', 'progress': 'build'}
+[0.018576] (nav2_custom_controller) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/cuttle/Desktop/Project/chapt8/plugins_practice/build/nav2_custom_controller', '--', '-j8', '-l8'], 'cwd': '/home/cuttle/Desktop/Project/chapt8/plugins_practice/build/nav2_custom_controller', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('VSCODE_CWD', '/home/cuttle/Desktop/Project/chapt8/plugins_practice'), ('VSCODE_ESM_ENTRYPOINT', 'vs/workbench/api/node/extensionHostProcess'), ('HTTPS_PROXY', 'http://192.168.30.1:7897'), ('CODEX_CI', '1'), ('LANGUAGE', 'en_US:en'), ('USER', 'cuttle'), ('LC_TIME', 'zh_CN.UTF-8'), ('CODEX_INTERNAL_ORIGINATOR_OVERRIDE', 'codex_vscode'), ('VSCODE_NLS_CONFIG', '{"userLocale":"en-us","osLocale":"en-us","resolvedLanguage":"en","defaultMessagesFile":"/usr/share/code/resources/app/out/nls.messages.json","locale":"en-us","availableLanguages":{}}'), ('VSCODE_HANDLES_UNCAUGHT_ERRORS', 'true'), ('XDG_SESSION_TYPE', 'wayland'), ('DEBUG', 'release'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/cuttle'), ('CHROME_DESKTOP', 'code.desktop'), ('OLDPWD', '/home/cuttle/Desktop/Project/chapt8/plugins_practice/src'), ('DESKTOP_SESSION', 'ubuntu'), ('NVM_BIN', '/home/cuttle/.nvm/versions/node/v22.22.2/bin'), ('NVM_INC', '/home/cuttle/.nvm/versions/node/v22.22.2/include/node'), ('VSCODE_IPC_HOOK', '/run/user/1000/vscode-bc89741c-1.11-main.sock'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('PAGER', 'cat'), ('LC_MONETARY', 'zh_CN.UTF-8'), ('LC_CTYPE', 'C.UTF-8'), ('SYSTEMD_EXEC_PID', '1388'), ('IM_CONFIG_CHECK_ENV', '1'), ('NO_COLOR', '1'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('NVM_DIR', '/home/cuttle/.nvm'), ('VSCODE_CRASH_REPORTER_PROCESS_TYPE', 'extensionHost'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/cuttle/ros2_ws/install'), ('ROS_DISTRO', 'humble'), ('GTK_IM_MODULE', 'fcitx'), ('LOGNAME', 'cuttle'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('RUST_LOG', 'warn'), ('USERNAME', 'cuttle'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('FC_FONTATIONS', '1'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/home/cuttle/.local/bin:/home/cuttle/.codex/tmp/arg0/codex-arg0PE3git:/home/cuttle/.nvm/versions/node/v22.22.2/bin:/opt/ros/humble/bin:/home/cuttle/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/home/cuttle/.vscode/extensions/openai.chatgpt-26.417.40842-linux-x64/bin/linux-x86_64'), ('SESSION_MANAGER', 'local/cuttle-virtual-machine:@/tmp/.ICE-unix/1349,unix/cuttle-virtual-machine:/tmp/.ICE-unix/1349'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'zh_CN.UTF-8'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/ab7523d6_51cd_4b78_a588_24c9655c4b71'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('GDK_BACKEND', 'wayland'), ('DISPLAY', ':0'), ('CODEX_SANDBOX_NETWORK_DISABLED', '1'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('LC_TELEPHONE', 'zh_CN.UTF-8'), ('XMODIFIERS', '@im=fcitx'), ('GH_PAGER', 'cat'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.ZTMDO3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.108'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LC_NAME', 'zh_CN.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('ELECTRON_RUN_AS_NODE', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('CODEX_THREAD_ID', '019db475-62e9-72a0-ab19-44a1ddde210c'), ('LC_MEASUREMENT', 'zh_CN.UTF-8'), ('LC_IDENTIFICATION', 'zh_CN.UTF-8'), ('GIT_PAGER', 'cat'), ('QT_IM_MODULE', 'fcitx'), ('PWD', '/home/cuttle/Desktop/Project/chapt8/plugins_practice/build/nav2_custom_controller'), ('VSCODE_CLI', '1'), ('LC_ALL', 'C.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('VSCODE_CODE_CACHE_PATH', '/home/cuttle/.config/Code/CachedData/560a9dba96f961efea7b1612916f89e5d5d4d679'), ('CLUTTER_IM_MODULE', 'fcitx'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/cuttle/.local/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('HTTP_PROXY', 'http://192.168.30.1:7897'), ('LC_NUMERIC', 'zh_CN.UTF-8'), ('LC_PAPER', 'zh_CN.UTF-8'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('ELECTRON_NO_ATTACH_CONSOLE', '1'), ('VSCODE_PID', '15470'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[0.099363] (-) TimerEvent: {}
+[0.121641] (nav2_custom_controller) StdoutLine: {'line': b'Consolidate compiler generated dependencies of target nav2_custom_controller_plugin\n'}
+[0.153358] (nav2_custom_controller) StdoutLine: {'line': b'[ 50%] Building CXX object CMakeFiles/nav2_custom_controller_plugin.dir/src/nav2_custom_controller.cpp.o\n'}
+[0.199627] (-) TimerEvent: {}
+[0.299995] (-) TimerEvent: {}
+[0.400304] (-) TimerEvent: {}
+[0.500603] (-) TimerEvent: {}
+[0.600886] (-) TimerEvent: {}
+[0.701182] (-) TimerEvent: {}
+[0.801593] (-) TimerEvent: {}
+[0.901994] (-) TimerEvent: {}
+[1.002346] (-) TimerEvent: {}
+[1.102700] (-) TimerEvent: {}
+[1.203000] (-) TimerEvent: {}
+[1.303299] (-) TimerEvent: {}
+[1.403586] (-) TimerEvent: {}
+[1.503890] (-) TimerEvent: {}
+[1.604190] (-) TimerEvent: {}
+[1.705369] (-) TimerEvent: {}
+[1.805619] (-) TimerEvent: {}
+[1.905999] (-) TimerEvent: {}
+[2.006305] (-) TimerEvent: {}
+[2.106650] (-) TimerEvent: {}
+[2.206955] (-) TimerEvent: {}
+[2.307258] (-) TimerEvent: {}
+[2.407777] (-) TimerEvent: {}
+[2.511397] (-) TimerEvent: {}
+[2.611710] (-) TimerEvent: {}
+[2.712028] (-) TimerEvent: {}
+[2.812309] (-) TimerEvent: {}
+[2.912632] (-) TimerEvent: {}
+[3.012915] (-) TimerEvent: {}
+[3.113209] (-) TimerEvent: {}
+[3.213542] (-) TimerEvent: {}
+[3.313942] (-) TimerEvent: {}
+[3.414248] (-) TimerEvent: {}
+[3.514574] (-) TimerEvent: {}
+[3.614854] (-) TimerEvent: {}
+[3.715154] (-) TimerEvent: {}
+[3.815662] (-) TimerEvent: {}
+[3.916005] (-) TimerEvent: {}
+[4.016269] (-) TimerEvent: {}
+[4.116557] (-) TimerEvent: {}
+[4.219388] (-) TimerEvent: {}
+[4.319691] (-) TimerEvent: {}
+[4.420100] (-) TimerEvent: {}
+[4.520411] (-) TimerEvent: {}
+[4.620691] (-) TimerEvent: {}
+[4.720985] (-) TimerEvent: {}
+[4.821279] (-) TimerEvent: {}
+[4.921612] (-) TimerEvent: {}
+[5.022379] (-) TimerEvent: {}
+[5.122713] (-) TimerEvent: {}
+[5.223194] (-) TimerEvent: {}
+[5.323497] (-) TimerEvent: {}
+[5.423791] (-) TimerEvent: {}
+[5.524106] (-) TimerEvent: {}
+[5.624536] (-) TimerEvent: {}
+[5.725041] (-) TimerEvent: {}
+[5.825504] (-) TimerEvent: {}
+[5.925891] (-) TimerEvent: {}
+[6.026225] (-) TimerEvent: {}
+[6.126564] (-) TimerEvent: {}
+[6.226914] (-) TimerEvent: {}
+[6.327232] (-) TimerEvent: {}
+[6.427543] (-) TimerEvent: {}
+[6.527827] (-) TimerEvent: {}
+[6.628107] (-) TimerEvent: {}
+[6.648331] (nav2_custom_controller) StdoutLine: {'line': b'[100%] Linking CXX shared library libnav2_custom_controller_plugin.so\n'}
+[6.728269] (-) TimerEvent: {}
+[6.828860] (-) TimerEvent: {}
+[6.929166] (-) TimerEvent: {}
+[7.029514] (-) TimerEvent: {}
+[7.043795] (nav2_custom_controller) StdoutLine: {'line': b'[100%] Built target nav2_custom_controller_plugin\n'}
+[7.059061] (nav2_custom_controller) CommandEnded: {'returncode': 0}
+[7.060844] (nav2_custom_controller) JobProgress: {'identifier': 'nav2_custom_controller', 'progress': 'install'}
+[7.073428] (nav2_custom_controller) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/cuttle/Desktop/Project/chapt8/plugins_practice/build/nav2_custom_controller'], 'cwd': '/home/cuttle/Desktop/Project/chapt8/plugins_practice/build/nav2_custom_controller', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('VSCODE_CWD', '/home/cuttle/Desktop/Project/chapt8/plugins_practice'), ('VSCODE_ESM_ENTRYPOINT', 'vs/workbench/api/node/extensionHostProcess'), ('HTTPS_PROXY', 'http://192.168.30.1:7897'), ('CODEX_CI', '1'), ('LANGUAGE', 'en_US:en'), ('USER', 'cuttle'), ('LC_TIME', 'zh_CN.UTF-8'), ('CODEX_INTERNAL_ORIGINATOR_OVERRIDE', 'codex_vscode'), ('VSCODE_NLS_CONFIG', '{"userLocale":"en-us","osLocale":"en-us","resolvedLanguage":"en","defaultMessagesFile":"/usr/share/code/resources/app/out/nls.messages.json","locale":"en-us","availableLanguages":{}}'), ('VSCODE_HANDLES_UNCAUGHT_ERRORS', 'true'), ('XDG_SESSION_TYPE', 'wayland'), ('DEBUG', 'release'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/cuttle'), ('CHROME_DESKTOP', 'code.desktop'), ('OLDPWD', '/home/cuttle/Desktop/Project/chapt8/plugins_practice/src'), ('DESKTOP_SESSION', 'ubuntu'), ('NVM_BIN', '/home/cuttle/.nvm/versions/node/v22.22.2/bin'), ('NVM_INC', '/home/cuttle/.nvm/versions/node/v22.22.2/include/node'), ('VSCODE_IPC_HOOK', '/run/user/1000/vscode-bc89741c-1.11-main.sock'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('PAGER', 'cat'), ('LC_MONETARY', 'zh_CN.UTF-8'), ('LC_CTYPE', 'C.UTF-8'), ('SYSTEMD_EXEC_PID', '1388'), ('IM_CONFIG_CHECK_ENV', '1'), ('NO_COLOR', '1'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('NVM_DIR', '/home/cuttle/.nvm'), ('VSCODE_CRASH_REPORTER_PROCESS_TYPE', 'extensionHost'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/cuttle/ros2_ws/install'), ('ROS_DISTRO', 'humble'), ('GTK_IM_MODULE', 'fcitx'), ('LOGNAME', 'cuttle'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('RUST_LOG', 'warn'), ('USERNAME', 'cuttle'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('FC_FONTATIONS', '1'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/home/cuttle/.local/bin:/home/cuttle/.codex/tmp/arg0/codex-arg0PE3git:/home/cuttle/.nvm/versions/node/v22.22.2/bin:/opt/ros/humble/bin:/home/cuttle/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/home/cuttle/.vscode/extensions/openai.chatgpt-26.417.40842-linux-x64/bin/linux-x86_64'), ('SESSION_MANAGER', 'local/cuttle-virtual-machine:@/tmp/.ICE-unix/1349,unix/cuttle-virtual-machine:/tmp/.ICE-unix/1349'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'zh_CN.UTF-8'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/ab7523d6_51cd_4b78_a588_24c9655c4b71'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('GDK_BACKEND', 'wayland'), ('DISPLAY', ':0'), ('CODEX_SANDBOX_NETWORK_DISABLED', '1'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('LC_TELEPHONE', 'zh_CN.UTF-8'), ('XMODIFIERS', '@im=fcitx'), ('GH_PAGER', 'cat'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.ZTMDO3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.108'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LC_NAME', 'zh_CN.UTF-8'), ('QT_ACCESSIBILITY', '1'), ('ELECTRON_RUN_AS_NODE', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('CODEX_THREAD_ID', '019db475-62e9-72a0-ab19-44a1ddde210c'), ('LC_MEASUREMENT', 'zh_CN.UTF-8'), ('LC_IDENTIFICATION', 'zh_CN.UTF-8'), ('GIT_PAGER', 'cat'), ('QT_IM_MODULE', 'fcitx'), ('PWD', '/home/cuttle/Desktop/Project/chapt8/plugins_practice/build/nav2_custom_controller'), ('VSCODE_CLI', '1'), ('LC_ALL', 'C.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('VSCODE_CODE_CACHE_PATH', '/home/cuttle/.config/Code/CachedData/560a9dba96f961efea7b1612916f89e5d5d4d679'), ('CLUTTER_IM_MODULE', 'fcitx'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/cuttle/.local/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('HTTP_PROXY', 'http://192.168.30.1:7897'), ('LC_NUMERIC', 'zh_CN.UTF-8'), ('LC_PAPER', 'zh_CN.UTF-8'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('ELECTRON_NO_ATTACH_CONSOLE', '1'), ('VSCODE_PID', '15470'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[7.086443] (nav2_custom_controller) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[7.086941] (nav2_custom_controller) StdoutLine: {'line': b'-- Installing: /home/cuttle/Desktop/Project/chapt8/plugins_practice/install/nav2_custom_controller/lib/libnav2_custom_controller_plugin.so\n'}
+[7.088470] (nav2_custom_controller) StdoutLine: {'line': b'-- Set runtime path of "/home/cuttle/Desktop/Project/chapt8/plugins_practice/install/nav2_custom_controller/lib/libnav2_custom_controller_plugin.so" to ""\n'}
+[7.088701] (nav2_custom_controller) StdoutLine: {'line': b'-- Up-to-date: /home/cuttle/Desktop/Project/chapt8/plugins_practice/install/nav2_custom_controller/include/\n'}
+[7.089376] (nav2_custom_controller) StdoutLine: {'line': b'-- Up-to-date: /home/cuttle/Desktop/Project/chapt8/plugins_practice/install/nav2_custom_controller/include//nav2_custom_controller\n'}
+[7.089858] (nav2_custom_controller) StdoutLine: {'line': b'-- Installing: /home/cuttle/Desktop/Project/chapt8/plugins_practice/install/nav2_custom_controller/include//nav2_custom_controller/nav2_custom_controller.hpp\n'}
+[7.089987] (nav2_custom_controller) StdoutLine: {'line': b'-- Up-to-date: /home/cuttle/Desktop/Project/chapt8/plugins_practice/install/nav2_custom_controller/share/nav2_custom_controller/nav2_custom_controller.xml\n'}
+[7.090107] (nav2_custom_controller) StdoutLine: {'line': b'-- Up-to-date: /home/cuttle/Desktop/Project/chapt8/plugins_practice/install/nav2_custom_controller/share/ament_index/resource_index/package_run_dependencies/nav2_custom_controller\n'}
+[7.090211] (nav2_custom_controller) StdoutLine: {'line': b'-- Up-to-date: /home/cuttle/Desktop/Project/chapt8/plugins_practice/install/nav2_custom_controller/share/ament_index/resource_index/parent_prefix_path/nav2_custom_controller\n'}
+[7.090333] (nav2_custom_controller) StdoutLine: {'line': b'-- Up-to-date: /home/cuttle/Desktop/Project/chapt8/plugins_practice/install/nav2_custom_controller/share/nav2_custom_controller/environment/ament_prefix_path.sh\n'}
+[7.090407] (nav2_custom_controller) StdoutLine: {'line': b'-- Up-to-date: /home/cuttle/Desktop/Project/chapt8/plugins_practice/install/nav2_custom_controller/share/nav2_custom_controller/environment/ament_prefix_path.dsv\n'}
+[7.090476] (nav2_custom_controller) StdoutLine: {'line': b'-- Up-to-date: /home/cuttle/Desktop/Project/chapt8/plugins_practice/install/nav2_custom_controller/share/nav2_custom_controller/environment/path.sh\n'}
+[7.090540] (nav2_custom_controller) StdoutLine: {'line': b'-- Up-to-date: /home/cuttle/Desktop/Project/chapt8/plugins_practice/install/nav2_custom_controller/share/nav2_custom_controller/environment/path.dsv\n'}
+[7.090606] (nav2_custom_controller) StdoutLine: {'line': b'-- Up-to-date: /home/cuttle/Desktop/Project/chapt8/plugins_practice/install/nav2_custom_controller/share/nav2_custom_controller/local_setup.bash\n'}
+[7.090669] (nav2_custom_controller) StdoutLine: {'line': b'-- Up-to-date: /home/cuttle/Desktop/Project/chapt8/plugins_practice/install/nav2_custom_controller/share/nav2_custom_controller/local_setup.sh\n'}
+[7.090803] (nav2_custom_controller) StdoutLine: {'line': b'-- Up-to-date: /home/cuttle/Desktop/Project/chapt8/plugins_practice/install/nav2_custom_controller/share/nav2_custom_controller/local_setup.zsh\n'}
+[7.090910] (nav2_custom_controller) StdoutLine: {'line': b'-- Up-to-date: /home/cuttle/Desktop/Project/chapt8/plugins_practice/install/nav2_custom_controller/share/nav2_custom_controller/local_setup.dsv\n'}
+[7.091050] (nav2_custom_controller) StdoutLine: {'line': b'-- Installing: /home/cuttle/Desktop/Project/chapt8/plugins_practice/install/nav2_custom_controller/share/nav2_custom_controller/package.dsv\n'}
+[7.091190] (nav2_custom_controller) StdoutLine: {'line': b'-- Up-to-date: /home/cuttle/Desktop/Project/chapt8/plugins_practice/install/nav2_custom_controller/share/ament_index/resource_index/packages/nav2_custom_controller\n'}
+[7.091325] (nav2_custom_controller) StdoutLine: {'line': b'-- Up-to-date: /home/cuttle/Desktop/Project/chapt8/plugins_practice/install/nav2_custom_controller/share/ament_index/resource_index/nav2_core__pluginlib__plugin/nav2_custom_controller\n'}
+[7.091446] (nav2_custom_controller) StdoutLine: {'line': b'-- Up-to-date: /home/cuttle/Desktop/Project/chapt8/plugins_practice/install/nav2_custom_controller/share/nav2_custom_controller/cmake/nav2_custom_controllerConfig.cmake\n'}
+[7.091534] (nav2_custom_controller) StdoutLine: {'line': b'-- Up-to-date: /home/cuttle/Desktop/Project/chapt8/plugins_practice/install/nav2_custom_controller/share/nav2_custom_controller/cmake/nav2_custom_controllerConfig-version.cmake\n'}
+[7.091601] (nav2_custom_controller) StdoutLine: {'line': b'-- Up-to-date: /home/cuttle/Desktop/Project/chapt8/plugins_practice/install/nav2_custom_controller/share/nav2_custom_controller/package.xml\n'}
+[7.092956] (nav2_custom_controller) CommandEnded: {'returncode': 0}
+[7.127007] (nav2_custom_controller) JobEnded: {'identifier': 'nav2_custom_controller', 'rc': 0}
+[7.128682] (-) EventReactorShutdown: {}

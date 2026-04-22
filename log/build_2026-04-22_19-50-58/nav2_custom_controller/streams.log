@@ -1,0 +1,20 @@
+[0.431s] Invoking command in '/home/cuttle/Desktop/Project/chapt8/plugins_practice/build/nav2_custom_controller': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/cuttle/Desktop/Project/chapt8/plugins_practice/build/nav2_custom_controller -- -j8 -l8
+[0.548s] [ 50%] [32mBuilding CXX object CMakeFiles/nav2_custom_controller_plugin.dir/src/nav2_custom_controller.cpp.o[0m
+[5.768s] [01m[K/home/cuttle/Desktop/Project/chapt8/plugins_practice/src/nav2_custom_controller/src/nav2_custom_controller.cpp:[m[K In member function ‘[01m[Kvirtual geometry_msgs::msg::TwistStamped nav2_custom_controller::CustomController::computeVelocityCommands(const PoseStamped&, const Twist&, nav2_core::GoalChecker*)[m[K’:
+[5.768s] [01m[K/home/cuttle/Desktop/Project/chapt8/plugins_practice/src/nav2_custom_controller/src/nav2_custom_controller.cpp:66:22:[m[K [01;31m[Kerror: [m[K‘[01m[KPlannerException[m[K’ is not a member of ‘[01m[Knav2_core[m[K’
+[5.768s]    66 |     throw nav2_core::[01;31m[KPlannerException[m[K("收到长度为零的路径");
+[5.768s]       |                      [01;31m[K^~~~~~~~~~~~~~~~[m[K
+[5.769s] [01m[K/home/cuttle/Desktop/Project/chapt8/plugins_practice/src/nav2_custom_controller/src/nav2_custom_controller.cpp:74:22:[m[K [01;31m[Kerror: [m[K‘[01m[KPlannerException[m[K’ is not a member of ‘[01m[Knav2_core[m[K’
+[5.769s]    74 |     throw nav2_core::[01;31m[KPlannerException[m[K("无法将机器人姿态转换为全局计划的坐标系");
+[5.769s]       |                      [01;31m[K^~~~~~~~~~~~~~~~[m[K
+[5.785s] [01m[K/home/cuttle/Desktop/Project/chapt8/plugins_practice/src/nav2_custom_controller/src/nav2_custom_controller.cpp:[m[K In member function ‘[01m[Kgeometry_msgs::msg::PoseStamped nav2_custom_controller::CustomController::getNearestTargetPose(const PoseStamped&)[m[K’:
+[5.785s] [01m[K/home/cuttle/Desktop/Project/chapt8/plugins_practice/src/nav2_custom_controller/src/nav2_custom_controller.cpp:120:20:[m[K [01;31m[Kerror: [m[K‘[01m[Knav2_util::geometry_utils[m[K’ has not been declared
+[5.786s]   120 |   using nav2_util::[01;31m[Kgeometry_utils[m[K::euclidean_distance;
+[5.786s]       |                    [01;31m[K^~~~~~~~~~~~~~[m[K
+[5.800s] [01m[K/home/cuttle/Desktop/Project/chapt8/plugins_practice/src/nav2_custom_controller/src/nav2_custom_controller.cpp:123:21:[m[K [01;31m[Kerror: [m[K‘[01m[Keuclidean_distance[m[K’ was not declared in this scope
+[5.801s]   123 |   double min_dist = [01;31m[Keuclidean_distance[m[K(current_pose, global_plan_.poses.at(0));
+[5.801s]       |                     [01;31m[K^~~~~~~~~~~~~~~~~~[m[K
+[7.524s] gmake[2]: *** [CMakeFiles/nav2_custom_controller_plugin.dir/build.make:76: CMakeFiles/nav2_custom_controller_plugin.dir/src/nav2_custom_controller.cpp.o] Error 1
+[7.524s] gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/nav2_custom_controller_plugin.dir/all] Error 2
+[7.525s] gmake: *** [Makefile:146: all] Error 2
+[7.528s] Invoked command in '/home/cuttle/Desktop/Project/chapt8/plugins_practice/build/nav2_custom_controller' returned '2': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/cuttle/Desktop/Project/chapt8/plugins_practice/build/nav2_custom_controller -- -j8 -l8

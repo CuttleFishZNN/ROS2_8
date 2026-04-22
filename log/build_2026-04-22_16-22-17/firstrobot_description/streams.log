@@ -1,0 +1,72 @@
+[0.062s] Invoking command in '/home/cuttle/Desktop/Project/chapt8/plugins_practice/build/firstrobot_description': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/cuttle/Desktop/Project/chapt8/plugins_practice/src/firstrobot_description -DCMAKE_INSTALL_PREFIX=/home/cuttle/Desktop/Project/chapt8/plugins_practice/install/firstrobot_description
+[0.577s] -- The C compiler identification is GNU 11.4.0
+[0.606s] -- The CXX compiler identification is GNU 11.4.0
+[0.606s] -- Detecting C compiler ABI info
+[0.606s] -- Detecting C compiler ABI info - done
+[0.606s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.606s] -- Detecting C compile features
+[0.606s] -- Detecting C compile features - done
+[0.607s] -- Detecting CXX compiler ABI info
+[0.715s] -- Detecting CXX compiler ABI info - done
+[0.727s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.727s] -- Detecting CXX compile features
+[0.728s] -- Detecting CXX compile features - done
+[0.734s] -- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)
+[1.064s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[1.286s] -- Found ament_lint_auto: 0.12.15 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[1.482s] -- Added test 'flake8' to check Python code syntax and style conventions
+[1.482s] -- Added test 'lint_cmake' to check CMake code style
+[1.486s] -- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+[1.490s] -- Added test 'xmllint' to check XML markup files
+[1.503s] -- Configuring done
+[1.529s] -- Generating done
+[1.533s] -- Build files have been written to: /home/cuttle/Desktop/Project/chapt8/plugins_practice/build/firstrobot_description
+[1.555s] Invoked command in '/home/cuttle/Desktop/Project/chapt8/plugins_practice/build/firstrobot_description' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/cuttle/Desktop/Project/chapt8/plugins_practice/src/firstrobot_description -DCMAKE_INSTALL_PREFIX=/home/cuttle/Desktop/Project/chapt8/plugins_practice/install/firstrobot_description
+[1.556s] Invoking command in '/home/cuttle/Desktop/Project/chapt8/plugins_practice/build/firstrobot_description': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/cuttle/Desktop/Project/chapt8/plugins_practice/build/firstrobot_description -- -j8 -l8
+[1.691s] Invoked command in '/home/cuttle/Desktop/Project/chapt8/plugins_practice/build/firstrobot_description' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/cuttle/Desktop/Project/chapt8/plugins_practice/build/firstrobot_description -- -j8 -l8
+[1.704s] Invoking command in '/home/cuttle/Desktop/Project/chapt8/plugins_practice/build/firstrobot_description': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/cuttle/Desktop/Project/chapt8/plugins_practice/build/firstrobot_description
+[1.724s] -- Install configuration: ""
+[1.726s] -- Installing: /home/cuttle/Desktop/Project/chapt8/plugins_practice/install/firstrobot_description/share/firstrobot_description/launch
+[1.726s] -- Installing: /home/cuttle/Desktop/Project/chapt8/plugins_practice/install/firstrobot_description/share/firstrobot_description/launch/display_robot.launch.py
+[1.726s] -- Installing: /home/cuttle/Desktop/Project/chapt8/plugins_practice/install/firstrobot_description/share/firstrobot_description/launch/gazebo_sim.launch.py
+[1.728s] -- Installing: /home/cuttle/Desktop/Project/chapt8/plugins_practice/install/firstrobot_description/share/firstrobot_description/launch/__pycache__
+[1.731s] -- Installing: /home/cuttle/Desktop/Project/chapt8/plugins_practice/install/firstrobot_description/share/firstrobot_description/launch/__pycache__/gazebo_sim.launch.cpython-310.pyc
+[1.733s] -- Installing: /home/cuttle/Desktop/Project/chapt8/plugins_practice/install/firstrobot_description/share/firstrobot_description/urdf
+[1.735s] -- Installing: /home/cuttle/Desktop/Project/chapt8/plugins_practice/install/firstrobot_description/share/firstrobot_description/urdf/firstRobot
+[1.735s] -- Installing: /home/cuttle/Desktop/Project/chapt8/plugins_practice/install/firstrobot_description/share/firstrobot_description/urdf/firstRobot/sensor
+[1.742s] -- Installing: /home/cuttle/Desktop/Project/chapt8/plugins_practice/install/firstrobot_description/share/firstrobot_description/urdf/firstRobot/sensor/laser.urdf.xacro
+[1.753s] -- Installing: /home/cuttle/Desktop/Project/chapt8/plugins_practice/install/firstrobot_description/share/firstrobot_description/urdf/firstRobot/sensor/imu.urdf.xacro
+[1.754s] -- Installing: /home/cuttle/Desktop/Project/chapt8/plugins_practice/install/firstrobot_description/share/firstrobot_description/urdf/firstRobot/sensor/camera.urdf.xacro
+[1.754s] -- Installing: /home/cuttle/Desktop/Project/chapt8/plugins_practice/install/firstrobot_description/share/firstrobot_description/urdf/firstRobot/common_inertia.xacro
+[1.754s] -- Installing: /home/cuttle/Desktop/Project/chapt8/plugins_practice/install/firstrobot_description/share/firstrobot_description/urdf/firstRobot/firstRobot.ros2_control.xacro
+[1.754s] -- Installing: /home/cuttle/Desktop/Project/chapt8/plugins_practice/install/firstrobot_description/share/firstrobot_description/urdf/firstRobot/plugins
+[1.754s] -- Installing: /home/cuttle/Desktop/Project/chapt8/plugins_practice/install/firstrobot_description/share/firstrobot_description/urdf/firstRobot/plugins/gazebo_sensor_plugin.xacro
+[1.754s] -- Installing: /home/cuttle/Desktop/Project/chapt8/plugins_practice/install/firstrobot_description/share/firstrobot_description/urdf/firstRobot/plugins/gazebo_control_plugin.xacro
+[1.754s] -- Installing: /home/cuttle/Desktop/Project/chapt8/plugins_practice/install/firstrobot_description/share/firstrobot_description/urdf/firstRobot/base.urdf.xacro
+[1.756s] -- Installing: /home/cuttle/Desktop/Project/chapt8/plugins_practice/install/firstrobot_description/share/firstrobot_description/urdf/firstRobot/firstRobot.urdf.xacro
+[1.757s] -- Installing: /home/cuttle/Desktop/Project/chapt8/plugins_practice/install/firstrobot_description/share/firstrobot_description/urdf/firstRobot/actuator
+[1.759s] -- Installing: /home/cuttle/Desktop/Project/chapt8/plugins_practice/install/firstrobot_description/share/firstrobot_description/urdf/firstRobot/actuator/caster.urdf.xacro
+[1.759s] -- Installing: /home/cuttle/Desktop/Project/chapt8/plugins_practice/install/firstrobot_description/share/firstrobot_description/urdf/firstRobot/actuator/wheel.urdf.xacro
+[1.766s] -- Installing: /home/cuttle/Desktop/Project/chapt8/plugins_practice/install/firstrobot_description/share/firstrobot_description/urdf/first_robot.urdf
+[1.766s] -- Installing: /home/cuttle/Desktop/Project/chapt8/plugins_practice/install/firstrobot_description/share/firstrobot_description/urdf/first_robot.pdf
+[1.766s] -- Installing: /home/cuttle/Desktop/Project/chapt8/plugins_practice/install/firstrobot_description/share/firstrobot_description/urdf/first_robot.gv
+[1.767s] -- Installing: /home/cuttle/Desktop/Project/chapt8/plugins_practice/install/firstrobot_description/share/firstrobot_description/world
+[1.767s] -- Installing: /home/cuttle/Desktop/Project/chapt8/plugins_practice/install/firstrobot_description/share/firstrobot_description/world/world
+[1.767s] -- Installing: /home/cuttle/Desktop/Project/chapt8/plugins_practice/install/firstrobot_description/share/firstrobot_description/config
+[1.768s] -- Installing: /home/cuttle/Desktop/Project/chapt8/plugins_practice/install/firstrobot_description/share/firstrobot_description/config/firstRobot_ros2_controller.yaml
+[1.773s] -- Installing: /home/cuttle/Desktop/Project/chapt8/plugins_practice/install/firstrobot_description/share/ament_index/resource_index/package_run_dependencies/firstrobot_description
+[1.774s] -- Installing: /home/cuttle/Desktop/Project/chapt8/plugins_practice/install/firstrobot_description/share/ament_index/resource_index/parent_prefix_path/firstrobot_description
+[1.774s] -- Installing: /home/cuttle/Desktop/Project/chapt8/plugins_practice/install/firstrobot_description/share/firstrobot_description/environment/ament_prefix_path.sh
+[1.774s] -- Installing: /home/cuttle/Desktop/Project/chapt8/plugins_practice/install/firstrobot_description/share/firstrobot_description/environment/ament_prefix_path.dsv
+[1.777s] -- Installing: /home/cuttle/Desktop/Project/chapt8/plugins_practice/install/firstrobot_description/share/firstrobot_description/environment/path.sh
+[1.778s] -- Installing: /home/cuttle/Desktop/Project/chapt8/plugins_practice/install/firstrobot_description/share/firstrobot_description/environment/path.dsv
+[1.778s] -- Installing: /home/cuttle/Desktop/Project/chapt8/plugins_practice/install/firstrobot_description/share/firstrobot_description/local_setup.bash
+[1.778s] -- Installing: /home/cuttle/Desktop/Project/chapt8/plugins_practice/install/firstrobot_description/share/firstrobot_description/local_setup.sh
+[1.779s] -- Installing: /home/cuttle/Desktop/Project/chapt8/plugins_practice/install/firstrobot_description/share/firstrobot_description/local_setup.zsh
+[1.779s] -- Installing: /home/cuttle/Desktop/Project/chapt8/plugins_practice/install/firstrobot_description/share/firstrobot_description/local_setup.dsv
+[1.779s] -- Installing: /home/cuttle/Desktop/Project/chapt8/plugins_practice/install/firstrobot_description/share/firstrobot_description/package.dsv
+[1.779s] -- Installing: /home/cuttle/Desktop/Project/chapt8/plugins_practice/install/firstrobot_description/share/ament_index/resource_index/packages/firstrobot_description
+[1.780s] -- Installing: /home/cuttle/Desktop/Project/chapt8/plugins_practice/install/firstrobot_description/share/firstrobot_description/cmake/firstrobot_descriptionConfig.cmake
+[1.780s] -- Installing: /home/cuttle/Desktop/Project/chapt8/plugins_practice/install/firstrobot_description/share/firstrobot_description/cmake/firstrobot_descriptionConfig-version.cmake
+[1.782s] -- Installing: /home/cuttle/Desktop/Project/chapt8/plugins_practice/install/firstrobot_description/share/firstrobot_description/package.xml
+[1.823s] Invoked command in '/home/cuttle/Desktop/Project/chapt8/plugins_practice/build/firstrobot_description' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/cuttle/Desktop/Project/chapt8/plugins_practice/build/firstrobot_description

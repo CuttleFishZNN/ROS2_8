@@ -1,0 +1,31 @@
+[0.018s] Invoking command in '/home/cuttle/Desktop/Project/chapt8/plugins_practice/build/nav2_custom_controller': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/cuttle/Desktop/Project/chapt8/plugins_practice/build/nav2_custom_controller -- -j8 -l8
+[0.119s] Consolidate compiler generated dependencies of target nav2_custom_controller_plugin
+[0.151s] [ 50%] Building CXX object CMakeFiles/nav2_custom_controller_plugin.dir/src/nav2_custom_controller.cpp.o
+[6.646s] [100%] Linking CXX shared library libnav2_custom_controller_plugin.so
+[7.042s] [100%] Built target nav2_custom_controller_plugin
+[7.057s] Invoked command in '/home/cuttle/Desktop/Project/chapt8/plugins_practice/build/nav2_custom_controller' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/cuttle/Desktop/Project/chapt8/plugins_practice/build/nav2_custom_controller -- -j8 -l8
+[7.071s] Invoking command in '/home/cuttle/Desktop/Project/chapt8/plugins_practice/build/nav2_custom_controller': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/cuttle/Desktop/Project/chapt8/plugins_practice/build/nav2_custom_controller
+[7.084s] -- Install configuration: ""
+[7.085s] -- Installing: /home/cuttle/Desktop/Project/chapt8/plugins_practice/install/nav2_custom_controller/lib/libnav2_custom_controller_plugin.so
+[7.086s] -- Set runtime path of "/home/cuttle/Desktop/Project/chapt8/plugins_practice/install/nav2_custom_controller/lib/libnav2_custom_controller_plugin.so" to ""
+[7.087s] -- Up-to-date: /home/cuttle/Desktop/Project/chapt8/plugins_practice/install/nav2_custom_controller/include/
+[7.087s] -- Up-to-date: /home/cuttle/Desktop/Project/chapt8/plugins_practice/install/nav2_custom_controller/include//nav2_custom_controller
+[7.088s] -- Installing: /home/cuttle/Desktop/Project/chapt8/plugins_practice/install/nav2_custom_controller/include//nav2_custom_controller/nav2_custom_controller.hpp
+[7.088s] -- Up-to-date: /home/cuttle/Desktop/Project/chapt8/plugins_practice/install/nav2_custom_controller/share/nav2_custom_controller/nav2_custom_controller.xml
+[7.088s] -- Up-to-date: /home/cuttle/Desktop/Project/chapt8/plugins_practice/install/nav2_custom_controller/share/ament_index/resource_index/package_run_dependencies/nav2_custom_controller
+[7.088s] -- Up-to-date: /home/cuttle/Desktop/Project/chapt8/plugins_practice/install/nav2_custom_controller/share/ament_index/resource_index/parent_prefix_path/nav2_custom_controller
+[7.088s] -- Up-to-date: /home/cuttle/Desktop/Project/chapt8/plugins_practice/install/nav2_custom_controller/share/nav2_custom_controller/environment/ament_prefix_path.sh
+[7.088s] -- Up-to-date: /home/cuttle/Desktop/Project/chapt8/plugins_practice/install/nav2_custom_controller/share/nav2_custom_controller/environment/ament_prefix_path.dsv
+[7.088s] -- Up-to-date: /home/cuttle/Desktop/Project/chapt8/plugins_practice/install/nav2_custom_controller/share/nav2_custom_controller/environment/path.sh
+[7.088s] -- Up-to-date: /home/cuttle/Desktop/Project/chapt8/plugins_practice/install/nav2_custom_controller/share/nav2_custom_controller/environment/path.dsv
+[7.088s] -- Up-to-date: /home/cuttle/Desktop/Project/chapt8/plugins_practice/install/nav2_custom_controller/share/nav2_custom_controller/local_setup.bash
+[7.088s] -- Up-to-date: /home/cuttle/Desktop/Project/chapt8/plugins_practice/install/nav2_custom_controller/share/nav2_custom_controller/local_setup.sh
+[7.088s] -- Up-to-date: /home/cuttle/Desktop/Project/chapt8/plugins_practice/install/nav2_custom_controller/share/nav2_custom_controller/local_setup.zsh
+[7.089s] -- Up-to-date: /home/cuttle/Desktop/Project/chapt8/plugins_practice/install/nav2_custom_controller/share/nav2_custom_controller/local_setup.dsv
+[7.089s] -- Installing: /home/cuttle/Desktop/Project/chapt8/plugins_practice/install/nav2_custom_controller/share/nav2_custom_controller/package.dsv
+[7.089s] -- Up-to-date: /home/cuttle/Desktop/Project/chapt8/plugins_practice/install/nav2_custom_controller/share/ament_index/resource_index/packages/nav2_custom_controller
+[7.089s] -- Up-to-date: /home/cuttle/Desktop/Project/chapt8/plugins_practice/install/nav2_custom_controller/share/ament_index/resource_index/nav2_core__pluginlib__plugin/nav2_custom_controller
+[7.089s] -- Up-to-date: /home/cuttle/Desktop/Project/chapt8/plugins_practice/install/nav2_custom_controller/share/nav2_custom_controller/cmake/nav2_custom_controllerConfig.cmake
+[7.089s] -- Up-to-date: /home/cuttle/Desktop/Project/chapt8/plugins_practice/install/nav2_custom_controller/share/nav2_custom_controller/cmake/nav2_custom_controllerConfig-version.cmake
+[7.089s] -- Up-to-date: /home/cuttle/Desktop/Project/chapt8/plugins_practice/install/nav2_custom_controller/share/nav2_custom_controller/package.xml
+[7.091s] Invoked command in '/home/cuttle/Desktop/Project/chapt8/plugins_practice/build/nav2_custom_controller' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/cuttle/Desktop/Project/chapt8/plugins_practice/build/nav2_custom_controller

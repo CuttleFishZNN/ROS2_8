@@ -1,0 +1,194 @@
+[0.156s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build', '--packages-select', 'nav2_custom_planner']
+[0.157s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=False, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=8, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=['nav2_custom_planner'], packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, allow_overriding=[], cmake_args=None, cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, mixin_files=None, mixin=None, verb_parser=<colcon_mixin.mixin.mixin_argument.MixinArgumentDecorator object at 0x79d741662d10>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0x79d741662860>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0x79d741662860>>, mixin_verb=('build',))
+[0.408s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[0.408s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[0.408s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[0.408s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[0.408s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[0.408s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[0.409s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/home/cuttle/Desktop/Project/chapt8/plugins_practice'
+[0.409s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[0.409s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[0.409s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[0.409s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[0.410s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[0.410s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[0.410s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[0.410s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[0.410s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[0.455s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['cmake', 'python']
+[0.455s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'cmake'
+[0.455s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python'
+[0.455s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['python_setup_py']
+[0.456s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python_setup_py'
+[0.456s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extensions ['ignore', 'ignore_ament_install']
+[0.456s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extension 'ignore'
+[0.456s] Level 1:colcon.colcon_core.package_identification:_identify(build) ignored
+[0.456s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extensions ['ignore', 'ignore_ament_install']
+[0.456s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extension 'ignore'
+[0.457s] Level 1:colcon.colcon_core.package_identification:_identify(install) ignored
+[0.457s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extensions ['ignore', 'ignore_ament_install']
+[0.457s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extension 'ignore'
+[0.457s] Level 1:colcon.colcon_core.package_identification:_identify(log) ignored
+[0.457s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ignore', 'ignore_ament_install']
+[0.457s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore'
+[0.457s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore_ament_install'
+[0.457s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_pkg']
+[0.458s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_pkg'
+[0.458s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_meta']
+[0.458s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_meta'
+[0.458s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ros']
+[0.458s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ros'
+[0.458s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['cmake', 'python']
+[0.458s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'cmake'
+[0.458s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python'
+[0.458s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['python_setup_py']
+[0.458s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python_setup_py'
+[0.459s] Level 1:colcon.colcon_core.package_identification:_identify(src/autopatrol_robot) by extensions ['ignore', 'ignore_ament_install']
+[0.459s] Level 1:colcon.colcon_core.package_identification:_identify(src/autopatrol_robot) by extension 'ignore'
+[0.459s] Level 1:colcon.colcon_core.package_identification:_identify(src/autopatrol_robot) by extension 'ignore_ament_install'
+[0.459s] Level 1:colcon.colcon_core.package_identification:_identify(src/autopatrol_robot) by extensions ['colcon_pkg']
+[0.459s] Level 1:colcon.colcon_core.package_identification:_identify(src/autopatrol_robot) by extension 'colcon_pkg'
+[0.459s] Level 1:colcon.colcon_core.package_identification:_identify(src/autopatrol_robot) by extensions ['colcon_meta']
+[0.459s] Level 1:colcon.colcon_core.package_identification:_identify(src/autopatrol_robot) by extension 'colcon_meta'
+[0.459s] Level 1:colcon.colcon_core.package_identification:_identify(src/autopatrol_robot) by extensions ['ros']
+[0.459s] Level 1:colcon.colcon_core.package_identification:_identify(src/autopatrol_robot) by extension 'ros'
+[0.464s] DEBUG:colcon.colcon_core.package_identification:Package 'src/autopatrol_robot' with type 'ros.ament_python' and name 'autopatrol_robot'
+[0.464s] Level 1:colcon.colcon_core.package_identification:_identify(src/firstrobot_application) by extensions ['ignore', 'ignore_ament_install']
+[0.464s] Level 1:colcon.colcon_core.package_identification:_identify(src/firstrobot_application) by extension 'ignore'
+[0.465s] Level 1:colcon.colcon_core.package_identification:_identify(src/firstrobot_application) by extension 'ignore_ament_install'
+[0.465s] Level 1:colcon.colcon_core.package_identification:_identify(src/firstrobot_application) by extensions ['colcon_pkg']
+[0.465s] Level 1:colcon.colcon_core.package_identification:_identify(src/firstrobot_application) by extension 'colcon_pkg'
+[0.465s] Level 1:colcon.colcon_core.package_identification:_identify(src/firstrobot_application) by extensions ['colcon_meta']
+[0.465s] Level 1:colcon.colcon_core.package_identification:_identify(src/firstrobot_application) by extension 'colcon_meta'
+[0.465s] Level 1:colcon.colcon_core.package_identification:_identify(src/firstrobot_application) by extensions ['ros']
+[0.465s] Level 1:colcon.colcon_core.package_identification:_identify(src/firstrobot_application) by extension 'ros'
+[0.466s] DEBUG:colcon.colcon_core.package_identification:Package 'src/firstrobot_application' with type 'ros.ament_python' and name 'firstrobot_application'
+[0.466s] Level 1:colcon.colcon_core.package_identification:_identify(src/firstrobot_description) by extensions ['ignore', 'ignore_ament_install']
+[0.467s] Level 1:colcon.colcon_core.package_identification:_identify(src/firstrobot_description) by extension 'ignore'
+[0.467s] Level 1:colcon.colcon_core.package_identification:_identify(src/firstrobot_description) by extension 'ignore_ament_install'
+[0.467s] Level 1:colcon.colcon_core.package_identification:_identify(src/firstrobot_description) by extensions ['colcon_pkg']
+[0.467s] Level 1:colcon.colcon_core.package_identification:_identify(src/firstrobot_description) by extension 'colcon_pkg'
+[0.467s] Level 1:colcon.colcon_core.package_identification:_identify(src/firstrobot_description) by extensions ['colcon_meta']
+[0.467s] Level 1:colcon.colcon_core.package_identification:_identify(src/firstrobot_description) by extension 'colcon_meta'
+[0.467s] Level 1:colcon.colcon_core.package_identification:_identify(src/firstrobot_description) by extensions ['ros']
+[0.467s] Level 1:colcon.colcon_core.package_identification:_identify(src/firstrobot_description) by extension 'ros'
+[0.468s] DEBUG:colcon.colcon_core.package_identification:Package 'src/firstrobot_description' with type 'ros.ament_cmake' and name 'firstrobot_description'
+[0.469s] Level 1:colcon.colcon_core.package_identification:_identify(src/firstrobot_navigation2) by extensions ['ignore', 'ignore_ament_install']
+[0.469s] Level 1:colcon.colcon_core.package_identification:_identify(src/firstrobot_navigation2) by extension 'ignore'
+[0.469s] Level 1:colcon.colcon_core.package_identification:_identify(src/firstrobot_navigation2) by extension 'ignore_ament_install'
+[0.469s] Level 1:colcon.colcon_core.package_identification:_identify(src/firstrobot_navigation2) by extensions ['colcon_pkg']
+[0.469s] Level 1:colcon.colcon_core.package_identification:_identify(src/firstrobot_navigation2) by extension 'colcon_pkg'
+[0.469s] Level 1:colcon.colcon_core.package_identification:_identify(src/firstrobot_navigation2) by extensions ['colcon_meta']
+[0.469s] Level 1:colcon.colcon_core.package_identification:_identify(src/firstrobot_navigation2) by extension 'colcon_meta'
+[0.469s] Level 1:colcon.colcon_core.package_identification:_identify(src/firstrobot_navigation2) by extensions ['ros']
+[0.470s] Level 1:colcon.colcon_core.package_identification:_identify(src/firstrobot_navigation2) by extension 'ros'
+[0.471s] DEBUG:colcon.colcon_core.package_identification:Package 'src/firstrobot_navigation2' with type 'ros.ament_cmake' and name 'firstrobot_navigation2'
+[0.471s] Level 1:colcon.colcon_core.package_identification:_identify(src/nav2_custom_planner) by extensions ['ignore', 'ignore_ament_install']
+[0.471s] Level 1:colcon.colcon_core.package_identification:_identify(src/nav2_custom_planner) by extension 'ignore'
+[0.471s] Level 1:colcon.colcon_core.package_identification:_identify(src/nav2_custom_planner) by extension 'ignore_ament_install'
+[0.471s] Level 1:colcon.colcon_core.package_identification:_identify(src/nav2_custom_planner) by extensions ['colcon_pkg']
+[0.471s] Level 1:colcon.colcon_core.package_identification:_identify(src/nav2_custom_planner) by extension 'colcon_pkg'
+[0.471s] Level 1:colcon.colcon_core.package_identification:_identify(src/nav2_custom_planner) by extensions ['colcon_meta']
+[0.471s] Level 1:colcon.colcon_core.package_identification:_identify(src/nav2_custom_planner) by extension 'colcon_meta'
+[0.471s] Level 1:colcon.colcon_core.package_identification:_identify(src/nav2_custom_planner) by extensions ['ros']
+[0.471s] Level 1:colcon.colcon_core.package_identification:_identify(src/nav2_custom_planner) by extension 'ros'
+[0.473s] DEBUG:colcon.colcon_core.package_identification:Package 'src/nav2_custom_planner' with type 'ros.ament_cmake' and name 'nav2_custom_planner'
+[0.473s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[0.473s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[0.473s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[0.473s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[0.473s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[0.586s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'firstrobot_application' in 'src/firstrobot_application'
+[0.586s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'firstrobot_description' in 'src/firstrobot_description'
+[0.586s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'firstrobot_navigation2' in 'src/firstrobot_navigation2'
+[0.586s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'autopatrol_robot' in 'src/autopatrol_robot'
+[0.587s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) check parameters
+[0.587s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) discover
+[0.589s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 0 installed packages in /home/cuttle/ros2_ws/install
+[0.591s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 372 installed packages in /opt/ros/humble
+[0.593s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) using defaults
+[0.686s] Level 5:colcon.colcon_core.verb:set package 'nav2_custom_planner' build argument 'cmake_args' from command line to 'None'
+[0.686s] Level 5:colcon.colcon_core.verb:set package 'nav2_custom_planner' build argument 'cmake_target' from command line to 'None'
+[0.686s] Level 5:colcon.colcon_core.verb:set package 'nav2_custom_planner' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.686s] Level 5:colcon.colcon_core.verb:set package 'nav2_custom_planner' build argument 'cmake_clean_cache' from command line to 'False'
+[0.686s] Level 5:colcon.colcon_core.verb:set package 'nav2_custom_planner' build argument 'cmake_clean_first' from command line to 'False'
+[0.686s] Level 5:colcon.colcon_core.verb:set package 'nav2_custom_planner' build argument 'cmake_force_configure' from command line to 'False'
+[0.686s] Level 5:colcon.colcon_core.verb:set package 'nav2_custom_planner' build argument 'ament_cmake_args' from command line to 'None'
+[0.686s] Level 5:colcon.colcon_core.verb:set package 'nav2_custom_planner' build argument 'catkin_cmake_args' from command line to 'None'
+[0.687s] Level 5:colcon.colcon_core.verb:set package 'nav2_custom_planner' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.687s] DEBUG:colcon.colcon_core.verb:Building package 'nav2_custom_planner' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/cuttle/Desktop/Project/chapt8/plugins_practice/build/nav2_custom_planner', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/cuttle/Desktop/Project/chapt8/plugins_practice/install/nav2_custom_planner', 'merge_install': False, 'path': '/home/cuttle/Desktop/Project/chapt8/plugins_practice/src/nav2_custom_planner', 'symlink_install': False, 'test_result_base': None}
+[0.687s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[0.688s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[0.689s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/cuttle/Desktop/Project/chapt8/plugins_practice/src/nav2_custom_planner' with build type 'ament_cmake'
+[0.689s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/cuttle/Desktop/Project/chapt8/plugins_practice/src/nav2_custom_planner'
+[0.692s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[0.692s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.692s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.709s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/cuttle/Desktop/Project/chapt8/plugins_practice/build/nav2_custom_planner': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/cuttle/Desktop/Project/chapt8/plugins_practice/build/nav2_custom_planner -- -j8 -l8
+[14.129s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/cuttle/Desktop/Project/chapt8/plugins_practice/build/nav2_custom_planner' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/cuttle/Desktop/Project/chapt8/plugins_practice/build/nav2_custom_planner -- -j8 -l8
+[14.145s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/cuttle/Desktop/Project/chapt8/plugins_practice/build/nav2_custom_planner': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/cuttle/Desktop/Project/chapt8/plugins_practice/build/nav2_custom_planner
+[14.163s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(nav2_custom_planner)
+[14.166s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/cuttle/Desktop/Project/chapt8/plugins_practice/build/nav2_custom_planner' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/cuttle/Desktop/Project/chapt8/plugins_practice/build/nav2_custom_planner
+[14.167s] Level 1:colcon.colcon_core.environment:checking '/home/cuttle/Desktop/Project/chapt8/plugins_practice/install/nav2_custom_planner' for CMake module files
+[14.168s] Level 1:colcon.colcon_core.environment:checking '/home/cuttle/Desktop/Project/chapt8/plugins_practice/install/nav2_custom_planner' for CMake config files
+[14.168s] Level 1:colcon.colcon_core.shell:create_environment_hook('nav2_custom_planner', 'cmake_prefix_path')
+[14.169s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/cuttle/Desktop/Project/chapt8/plugins_practice/install/nav2_custom_planner/share/nav2_custom_planner/hook/cmake_prefix_path.ps1'
+[14.170s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/cuttle/Desktop/Project/chapt8/plugins_practice/install/nav2_custom_planner/share/nav2_custom_planner/hook/cmake_prefix_path.dsv'
+[14.170s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/cuttle/Desktop/Project/chapt8/plugins_practice/install/nav2_custom_planner/share/nav2_custom_planner/hook/cmake_prefix_path.sh'
+[14.172s] Level 1:colcon.colcon_core.environment:checking '/home/cuttle/Desktop/Project/chapt8/plugins_practice/install/nav2_custom_planner/lib'
+[14.173s] Level 1:colcon.colcon_core.shell:create_environment_hook('nav2_custom_planner', 'ld_library_path_lib')
+[14.173s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/cuttle/Desktop/Project/chapt8/plugins_practice/install/nav2_custom_planner/share/nav2_custom_planner/hook/ld_library_path_lib.ps1'
+[14.174s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/cuttle/Desktop/Project/chapt8/plugins_practice/install/nav2_custom_planner/share/nav2_custom_planner/hook/ld_library_path_lib.dsv'
+[14.175s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/cuttle/Desktop/Project/chapt8/plugins_practice/install/nav2_custom_planner/share/nav2_custom_planner/hook/ld_library_path_lib.sh'
+[14.176s] Level 1:colcon.colcon_core.environment:checking '/home/cuttle/Desktop/Project/chapt8/plugins_practice/install/nav2_custom_planner/bin'
+[14.176s] Level 1:colcon.colcon_core.environment:checking '/home/cuttle/Desktop/Project/chapt8/plugins_practice/install/nav2_custom_planner/lib/pkgconfig/nav2_custom_planner.pc'
+[14.176s] Level 1:colcon.colcon_core.environment:checking '/home/cuttle/Desktop/Project/chapt8/plugins_practice/install/nav2_custom_planner/lib/python3.10/site-packages'
+[14.177s] Level 1:colcon.colcon_core.environment:checking '/home/cuttle/Desktop/Project/chapt8/plugins_practice/install/nav2_custom_planner/bin'
+[14.177s] INFO:colcon.colcon_core.shell:Creating package script '/home/cuttle/Desktop/Project/chapt8/plugins_practice/install/nav2_custom_planner/share/nav2_custom_planner/package.ps1'
+[14.179s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/cuttle/Desktop/Project/chapt8/plugins_practice/install/nav2_custom_planner/share/nav2_custom_planner/package.dsv'
+[14.180s] INFO:colcon.colcon_core.shell:Creating package script '/home/cuttle/Desktop/Project/chapt8/plugins_practice/install/nav2_custom_planner/share/nav2_custom_planner/package.sh'
+[14.181s] INFO:colcon.colcon_core.shell:Creating package script '/home/cuttle/Desktop/Project/chapt8/plugins_practice/install/nav2_custom_planner/share/nav2_custom_planner/package.bash'
+[14.183s] INFO:colcon.colcon_core.shell:Creating package script '/home/cuttle/Desktop/Project/chapt8/plugins_practice/install/nav2_custom_planner/share/nav2_custom_planner/package.zsh'
+[14.184s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/cuttle/Desktop/Project/chapt8/plugins_practice/install/nav2_custom_planner/share/colcon-core/packages/nav2_custom_planner)
+[14.185s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(nav2_custom_planner)
+[14.185s] Level 1:colcon.colcon_core.environment:checking '/home/cuttle/Desktop/Project/chapt8/plugins_practice/install/nav2_custom_planner' for CMake module files
+[14.186s] Level 1:colcon.colcon_core.environment:checking '/home/cuttle/Desktop/Project/chapt8/plugins_practice/install/nav2_custom_planner' for CMake config files
+[14.186s] Level 1:colcon.colcon_core.shell:create_environment_hook('nav2_custom_planner', 'cmake_prefix_path')
+[14.186s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/cuttle/Desktop/Project/chapt8/plugins_practice/install/nav2_custom_planner/share/nav2_custom_planner/hook/cmake_prefix_path.ps1'
+[14.187s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/cuttle/Desktop/Project/chapt8/plugins_practice/install/nav2_custom_planner/share/nav2_custom_planner/hook/cmake_prefix_path.dsv'
+[14.188s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/cuttle/Desktop/Project/chapt8/plugins_practice/install/nav2_custom_planner/share/nav2_custom_planner/hook/cmake_prefix_path.sh'
+[14.189s] Level 1:colcon.colcon_core.environment:checking '/home/cuttle/Desktop/Project/chapt8/plugins_practice/install/nav2_custom_planner/lib'
+[14.189s] Level 1:colcon.colcon_core.shell:create_environment_hook('nav2_custom_planner', 'ld_library_path_lib')
+[14.189s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/cuttle/Desktop/Project/chapt8/plugins_practice/install/nav2_custom_planner/share/nav2_custom_planner/hook/ld_library_path_lib.ps1'
+[14.190s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/cuttle/Desktop/Project/chapt8/plugins_practice/install/nav2_custom_planner/share/nav2_custom_planner/hook/ld_library_path_lib.dsv'
+[14.190s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/cuttle/Desktop/Project/chapt8/plugins_practice/install/nav2_custom_planner/share/nav2_custom_planner/hook/ld_library_path_lib.sh'
+[14.191s] Level 1:colcon.colcon_core.environment:checking '/home/cuttle/Desktop/Project/chapt8/plugins_practice/install/nav2_custom_planner/bin'
+[14.191s] Level 1:colcon.colcon_core.environment:checking '/home/cuttle/Desktop/Project/chapt8/plugins_practice/install/nav2_custom_planner/lib/pkgconfig/nav2_custom_planner.pc'
+[14.191s] Level 1:colcon.colcon_core.environment:checking '/home/cuttle/Desktop/Project/chapt8/plugins_practice/install/nav2_custom_planner/lib/python3.10/site-packages'
+[14.192s] Level 1:colcon.colcon_core.environment:checking '/home/cuttle/Desktop/Project/chapt8/plugins_practice/install/nav2_custom_planner/bin'
+[14.192s] INFO:colcon.colcon_core.shell:Creating package script '/home/cuttle/Desktop/Project/chapt8/plugins_practice/install/nav2_custom_planner/share/nav2_custom_planner/package.ps1'
+[14.194s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/cuttle/Desktop/Project/chapt8/plugins_practice/install/nav2_custom_planner/share/nav2_custom_planner/package.dsv'
+[14.195s] INFO:colcon.colcon_core.shell:Creating package script '/home/cuttle/Desktop/Project/chapt8/plugins_practice/install/nav2_custom_planner/share/nav2_custom_planner/package.sh'
+[14.196s] INFO:colcon.colcon_core.shell:Creating package script '/home/cuttle/Desktop/Project/chapt8/plugins_practice/install/nav2_custom_planner/share/nav2_custom_planner/package.bash'
+[14.197s] INFO:colcon.colcon_core.shell:Creating package script '/home/cuttle/Desktop/Project/chapt8/plugins_practice/install/nav2_custom_planner/share/nav2_custom_planner/package.zsh'
+[14.198s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/cuttle/Desktop/Project/chapt8/plugins_practice/install/nav2_custom_planner/share/colcon-core/packages/nav2_custom_planner)
+[14.198s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[14.199s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[14.199s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '0'
+[14.200s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[14.207s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[14.207s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[14.207s] INFO:colcon.colcon_notification.desktop_notification:Sending desktop notification using 'notify2'
+[14.207s] DEBUG:colcon.colcon_notification.desktop_notification.notify2:Failed to initialize notify2: org.freedesktop.DBus.Error.AccessDenied: Failed to connect to socket /run/user/1000/bus: Operation not permitted
+[14.208s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[14.208s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/cuttle/Desktop/Project/chapt8/plugins_practice/install/local_setup.ps1'
+[14.209s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/cuttle/Desktop/Project/chapt8/plugins_practice/install/_local_setup_util_ps1.py'
+[14.211s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/cuttle/Desktop/Project/chapt8/plugins_practice/install/setup.ps1'
+[14.214s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/cuttle/Desktop/Project/chapt8/plugins_practice/install/local_setup.sh'
+[14.215s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/cuttle/Desktop/Project/chapt8/plugins_practice/install/_local_setup_util_sh.py'
+[14.216s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/cuttle/Desktop/Project/chapt8/plugins_practice/install/setup.sh'
+[14.218s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/cuttle/Desktop/Project/chapt8/plugins_practice/install/local_setup.bash'
+[14.219s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/cuttle/Desktop/Project/chapt8/plugins_practice/install/setup.bash'
+[14.221s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/cuttle/Desktop/Project/chapt8/plugins_practice/install/local_setup.zsh'
+[14.221s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/cuttle/Desktop/Project/chapt8/plugins_practice/install/setup.zsh'
